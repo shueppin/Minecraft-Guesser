@@ -174,7 +174,6 @@ class JavaEditionVersionParser(HTMLParser):
 def download_versions() -> None:
     """Fetch the list page, extract Java Edition rows, and save versions.json."""
     page_title = "List_of_blocks_by_version"
-    html = ""
 
     # Call API
     api_url = "https://minecraft.wiki/api.php"
@@ -196,16 +195,12 @@ def download_versions() -> None:
 
     print("Website loaded successfully via MediaWiki API.")
 
-
-
     # Extract data
     parser = JavaEditionVersionParser()
     parser.feed(html)
 
     data = parser.records
     print(f"Extracted {len(data)} block records from the Java Edition table.")
-
-
 
     # Process versions
     versions: list[str] = []
@@ -218,8 +213,6 @@ def download_versions() -> None:
     for version in versions:
         version_formated[version] = ""
 
-
-
     # Save versions to JSON file
     output_dir = Path(__file__).resolve().parent
 
@@ -231,5 +224,3 @@ def download_versions() -> None:
 
 # Never run this function again !!!
 # download_versions()
-    
-
