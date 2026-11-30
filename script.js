@@ -426,62 +426,31 @@ function parseMinecraftVersion(version) {
     ];
 }
 
+// One string describing the feedback a guess would show against a target
+function feedbackSignature(guessObj, targetObj) {
+    return fieldConfig.map(({ key }) => {
+        const c = compareField(key, guessObj[key], targetObj[key]);
+        return c.status + (c.arrow || '');
+    }).join('|');
+}
+
+// Items still possible, given a list of guesses and a (hypothetical) mystery
+function getPossibleKeys(guessKeys, mysteryObj) {
+    const keys = Object.keys(allData);
+    if (guessKeys.length === 0) return keys;
+
+    const targetSigs = guessKeys.map(g => feedbackSignature(allData[g], mysteryObj));
+
+    return keys.filter(k =>
+        guessKeys.every((g, i) =>
+            feedbackSignature(allData[g], allData[k]) === targetSigs[i]
+        )
+    );
+}
 
 function updatePossibleCount() {
     if (!possibleCountNumber) return;
-
-    const possibleKeys = Object.keys(allData).filter(key => {
-        return isPossibleAnswer(allData[key]);
-    });
-
-    possibleCountNumber.textContent = possibleKeys.length;
-}
-
-
-function isPossibleAnswer(candidate) {
-
-    // With no guesses, every item is still possible.
-    if (guesses.length === 0) {
-        return true;
-    }
-
-    /*
-     * For every previous guess, determine what feedback that guess
-     * would produce if `candidate` were the mystery answer.
-     *
-     * IMPORTANT:
-     * The order must be:
-     *
-     *     guessed item -> candidate mystery item
-     *
-     * This is the same order used by renderGuess().
-     */
-    return guesses.every(guessKey => {
-
-        const guessObject = allData[guessKey];
-
-        return fieldConfig.every(({ key }) => {
-
-            // Feedback that was actually shown for this guess.
-            const actualFeedback = compareField(
-                key,
-                guessObject[key],
-                mysteryObject[key]
-            );
-
-            // Feedback that would be shown if `candidate` were the answer.
-            const candidateFeedback = compareField(
-                key,
-                guessObject[key],
-                candidate[key]
-            );
-
-            return (
-                actualFeedback.status === candidateFeedback.status &&
-                actualFeedback.arrow === candidateFeedback.arrow
-            );
-        });
-    });
+    possibleCountNumber.textContent = getPossibleKeys(guesses, mysteryObject).length;
 }
 
 
@@ -502,4 +471,5 @@ function finishGame() {
             Guesses: ${guessesNeeded}
         </div>
     `;
+    if (typeof showAnalyzeButton === 'function') showAnalyzeButton();
 }
