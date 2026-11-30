@@ -1,6 +1,5 @@
 /* Home page (index.html) */
 @import url("../base.css");
-@import url("../buttons.css");
 
 .home-page {
     display: flex;
@@ -38,10 +37,26 @@
     margin-bottom: 10px;
 }
 
-.home-buttons {
+.page-buttons {
     display: flex;
     gap: 20px;
     justify-content: center;
     margin-top: 40px;
     flex-wrap: wrap;
+}
+
+.page-btn {
+    text-decoration: none;
+    color: white;
+    padding: 18px 36px;
+    border-radius: 18px;
+    font-size: 22px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #22c55e, #15803d);
+    transition: all 0.2s ease;
+    box-shadow: 0 10px 30px rgba(34,197,94,0.25);
+}
+
+.page-btn:hover {
+    transform: translateY(-4px) scale(1.02);
 }

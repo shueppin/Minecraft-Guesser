@@ -1,6 +1,5 @@
 /* Game pages (blocks.html, items.html, etc.) */
 @import url("../base.css");
-@import url("../buttons.css");
 @import url("search.css");
 @import url("guess-table.css");
 @import url("score.css");
