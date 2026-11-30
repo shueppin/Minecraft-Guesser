@@ -134,6 +134,17 @@ async function analyzeGame(onProgress) {
         const target = matrix[guessIdx][mysteryIdx];
         const after = possible.filter(m => matrix[guessIdx][m] === target);
 
+        // A guess that matched the answer in every field but isn't the answer
+        // was unavoidable luck: it gets the reduced cost and no rank penalty.
+        const ambiguous = keys[guessIdx] !== mysteryKey
+            && isAmbiguousMatch(allData[keys[guessIdx]], mysteryObject);
+
+        const guessCost = ambiguous ? AMBIGUOUS_GUESS_DEDUCTION : SCORE_DEDUCTION_PER_GUESS;
+
+        // 0 for a best guess, then 1 point per band of (total / RANK_BANDS)
+        // strictly better guesses: 1-50 -> 1, 51-100 -> 2, ... for 500 items.
+        const rankPenalty = ambiguous ? 0 : Math.ceil((better * RANK_BANDS) / D);
+
         rows.push({
             step: step + 1,
             guessKey: keys[guessIdx],
@@ -144,7 +155,10 @@ async function analyzeGame(onProgress) {
             better,
             total: scores.length,
             bestKey: keys[best.idx],
-            bestExpected: best.expected
+            bestExpected: best.expected,
+            ambiguous,
+            guessCost,
+            rankPenalty
         });
 
         used.add(guessIdx);
@@ -263,22 +277,39 @@ function openAnalysis() {
         return;
     }
 
+    // Still running (it starts automatically when the game ends).
     renderAnalysisLoading();
 
-    // Already running (popup was closed and reopened): just keep waiting.
-    if (analysisPromise) return;
-
-    analysisPromise = analyzeGame(updateAnalysisProgress)
-        .then(rows => {
-            analysisCache = rows;
-            renderAnalysis(rows);
-        })
-        .catch(err => {
-            console.error(err);
-            analysisPromise = null;
+    startAnalysis()
+        .then(renderAnalysis)
+        .catch(() => {
             document.getElementById('analysisBody').innerHTML =
                 '<p class="analysis-message">Something went wrong while analyzing. Close this window and try again.</p>';
         });
+}
+
+/*
+ * Starts the calculation once and shares it between the score and the popup.
+ * Resolves with the result rows (instantly when already cached).
+ */
+function startAnalysis() {
+
+    if (analysisCache) return Promise.resolve(analysisCache);
+
+    if (!analysisPromise) {
+        analysisPromise = analyzeGame(updateAnalysisProgress)
+            .then(rows => {
+                analysisCache = rows;
+                return rows;
+            })
+            .catch(err => {
+                console.error(err);
+                analysisPromise = null;   // allow a retry
+                throw err;
+            });
+    }
+
+    return analysisPromise;
 }
 
 function closeAnalysis() {
@@ -343,6 +374,14 @@ function renderAnalysis(rows) {
                </div>
                <div class="rank-sub">avg. ${formatNumber(row.bestExpected)} left</div>`;
 
+        const total = row.guessCost + row.rankPenalty;
+        const pointsHtml = `<div class="rank-label">-${total}</div>`
+            + (row.ambiguous
+                ? `<div class="rank-sub">ambiguous guess</div>`
+                : row.rankPenalty
+                    ? `<div class="rank-sub">incl. -${row.rankPenalty} for rank</div>`
+                    : '');
+
         return `
             <tr>
                 <td>${row.step}</td>
@@ -356,6 +395,7 @@ function renderAnalysis(rows) {
                 <td class="${rankClass(row)}">${rankHtml}</td>
                 <td>${formatNumber(row.expected)}</td>
                 <td>${bestHtml}</td>
+                <td>${pointsHtml}</td>
             </tr>
         `;
     }).join('');
@@ -374,6 +414,7 @@ function renderAnalysis(rows) {
                         <th>Rank</th>
                         <th>Avg. left</th>
                         <th>Best guess</th>
+                        <th>Points</th>
                     </tr>
                 </thead>
                 <tbody>${rowsHtml}</tbody>

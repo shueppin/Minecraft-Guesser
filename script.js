@@ -18,7 +18,9 @@ let gameFinished = false;
 
 const MAX_SCORE = 100;
 const MIN_SCORE = 1;
-const SCORE_DEDUCTION_PER_GUESS = 8;
+const SCORE_DEDUCTION_PER_GUESS = 10;
+const AMBIGUOUS_GUESS_DEDUCTION = 5;
+const RANK_BANDS = 10;  // each band = 1/10 of all elements. This is used for score based on analysis of the game
 
 init();
 
@@ -458,18 +460,82 @@ function finishGame() {
 
     gameFinished = true;
 
-    const guessesNeeded = guesses.length;
-
-    let score = MAX_SCORE - ((guessesNeeded - 1) * SCORE_DEDUCTION_PER_GUESS);
-
-    score = Math.max(MIN_SCORE, score);
-
     scoreContainer.innerHTML = `
-        <div class="finished">
+        <div class="finished" id="scoreText">
             You found today's ${config.type.slice(0, -1)}!<br>
-            Score: ${score}/100<br>
-            Guesses: ${guessesNeeded}
+            Guesses: ${guesses.length} <br>
+            Score: calculating&hellip;
         </div>
     `;
-    if (typeof showAnalyzeButton === 'function') showAnalyzeButton();
+
+    // Button goes into the score row (must come after the innerHTML above)
+    showAnalyzeButton();
+
+    // Analysis starts automatically in the background; the score needs it
+    startAnalysis()
+        .then(rows => renderScore(rows))
+        .catch(() => renderScore(null));   // fallback: guess count only
+}
+
+function renderScore(rows) {
+
+    const guessesNeeded = guesses.length;
+    const totalItems = Object.keys(allData).length;
+    const band = Math.round((totalItems / RANK_BANDS) * 10) / 10;   // size of one rank band
+
+    let guessPenalty, rankPenalty, normalCount, ambiguousCount;
+
+    if (rows) {
+        guessPenalty = rows.reduce((sum, r) => sum + r.guessCost, 0);
+        rankPenalty = rows.reduce((sum, r) => sum + r.rankPenalty, 0);
+        ambiguousCount = rows.filter(r => r.ambiguous).length;
+        normalCount = rows.length - ambiguousCount;
+    } else {
+        normalCount = guessesNeeded - 1;
+        ambiguousCount = 0;
+        guessPenalty = normalCount * SCORE_DEDUCTION_PER_GUESS;
+        rankPenalty = 0;
+    }
+
+    const score = Math.max(MIN_SCORE, MAX_SCORE - guessPenalty - rankPenalty);
+
+    const guessDetail = ambiguousCount > 0
+        ? `${normalCount} × ${SCORE_DEDUCTION_PER_GUESS} + ${ambiguousCount} × ${AMBIGUOUS_GUESS_DEDUCTION}`
+        : `${normalCount} × ${SCORE_DEDUCTION_PER_GUESS}`;
+
+    const rankExplanation = rows
+        ? `After the game, each of your guesses is compared with every item you could have picked at that moment.
+           The best guess is the one that leaves the fewest possible answers on average. 
+           For each guess we count how many items would have been <b>strictly better</b>. 
+           You lose <b>1 point per ${band} better items</b> (${Math.round(100 / RANK_BANDS)}% of all ${totalItems} items), rounded up:
+           0 better = 0 points, 1–${band} = 1 point, ${band + 1}–${band * 2} = 2 points, and so on.
+           Ties with the best guess cost nothing.`
+        : `The analysis was not available, so no rank penalty was applied.`;
+
+    document.getElementById('scoreText').innerHTML = `
+        You found today's ${config.type.slice(0, -1)}!<br>
+        Guesses: ${guessesNeeded} <br>
+        <span class="score-hover" tabindex="0">
+            Score: ${score}/100
+            <span class="score-tooltip" role="tooltip">
+                <span class="score-tooltip-inner">
+                    <strong>Score breakdown</strong>
+                    <span class="tt-row"><span>Guesses used</span><b>${guessesNeeded}</b></span>
+                    <span class="tt-row"><span>Guess penalty (${guessDetail})</span><b>-${guessPenalty}</b></span>
+                    <span class="tt-row"><span>Rank penalty</span><b>-${rankPenalty}</b></span>
+                    <span class="tt-row tt-total"><span>${MAX_SCORE} - ${guessPenalty} - ${rankPenalty}</span><b>${score}</b></span>
+
+                    <span class="tt-text"><b>Guess penalty:</b>
+                        every guess except your final, correct one costs ${SCORE_DEDUCTION_PER_GUESS} points.
+                        A guess that matched the answer in every field but was a different item (an
+                        <i>ambiguous</i> guess) was unavoidable luck, so it only costs ${AMBIGUOUS_GUESS_DEDUCTION}.</span>
+
+                    <span class="tt-text"><b>Rank penalty:</b> ${rankExplanation}
+                        Ambiguous guesses have no rank penalty.</span>
+
+                    <span class="tt-text">The score never goes below ${MIN_SCORE}. Click "Analyze my game" for the penalty of each guess.</span>
+                </span>
+            </span>
+        </span>
+    `;
 }

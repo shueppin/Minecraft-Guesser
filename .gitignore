@@ -1,3 +1,4 @@
 .idea
 /mcdle_solver/out
 */__pycache__
+*.pyc

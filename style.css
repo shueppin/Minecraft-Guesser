@@ -392,3 +392,90 @@ td {
 #possibleCountNumber {
     font-size: 22px;
 }
+
+/* Score hover tooltip */
+.score-hover {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+    border-bottom: 2px dotted rgba(74, 222, 128, 0.6);
+}
+
+.score-hover:focus {
+    outline: none;
+}
+
+.score-hover:focus-visible {
+    outline: 3px solid #4ade80;
+    outline-offset: 4px;
+    border-radius: 6px;
+}
+
+/* Outer box is transparent and touches the score, so the cursor can move onto the tooltip */
+.score-tooltip {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1500;
+    width: min(400px, 90vw);
+    padding-top: 10px;
+
+    text-align: left;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.45;
+    color: var(--text);
+    cursor: default;
+}
+
+.score-tooltip-inner {
+    display: block;
+    padding: 14px 16px;
+    background: rgba(15, 23, 42, 0.98);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.score-hover:hover .score-tooltip,
+.score-hover:focus .score-tooltip,
+.score-hover:focus-within .score-tooltip {
+    display: block;
+}
+
+.score-tooltip strong {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    color: var(--text);
+}
+
+.score-tooltip .tt-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 3px 0;
+}
+
+.score-tooltip .tt-row b {
+    white-space: nowrap;
+}
+
+.score-tooltip .tt-total {
+    margin-top: 4px;
+    padding-top: 6px;
+    border-top: 1px solid var(--border);
+    font-weight: 800;
+}
+
+.score-tooltip .tt-text {
+    display: block;
+    margin-top: 10px;
+    color: var(--muted);
+}
+
+.score-tooltip .tt-text b {
+    color: var(--text);
+}
