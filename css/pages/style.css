@@ -1,0 +1,55 @@
+/* Game pages (blocks.html, items.html, etc.) */
+@import url("../base.css");
+@import url("../buttons.css");
+@import url("search.css");
+@import url("guess-table.css");
+@import url("score.css");
+@import url("analyzer.css");
+
+
+.game-container {
+    width: 96%;
+    max-width: 1600px;
+    margin: auto;
+    padding: 30px 10px 60px;
+}
+
+.game-container h2 {
+    text-align: center;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 52px;
+    margin-bottom: 30px;
+}
+
+.page-title a {
+    color: white;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.page-title a:hover {
+    color: #4ade80;
+}
+
+#possibleCount {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: right;
+    margin: 0 0 6px 0;
+    padding: 0 4px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#possibleCountNumber {
+    font-size: 22px;
+}
+
+@media (max-width: 1000px) {
+    .page-title {
+        font-size: 34px;
+    }
+}

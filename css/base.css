@@ -1,0 +1,37 @@
+/* Reset, design tokens, page background, links */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #0f172a;
+    --card: rgba(30, 41, 59, 0.92);
+    --border: rgba(255,255,255,0.08);
+    --green: #22c55e;
+    --orange: #f59e0b;
+    --red: #ef4444;
+    --text: #f8fafc;
+    --muted: #cbd5e1;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Inter, Arial, sans-serif;
+    background:
+        radial-gradient(circle at top left, #1e293b 0%, transparent 30%),
+        radial-gradient(circle at bottom right, #14532d 0%, transparent 25%),
+        linear-gradient(135deg, #020617, #0f172a);
+    color: var(--text);
+}
+
+a {
+    color: #22c55e;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+a:hover {
+    color: #4ade80;
+}

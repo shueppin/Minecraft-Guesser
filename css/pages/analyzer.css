@@ -1,34 +1,3 @@
-/* Score row: message centered, analyze button on the right */
-#scoreContainer {
-    position: relative;
-}
-
-.analyze-btn {
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
-
-    padding: 14px 22px;
-    border: none;
-    border-radius: 16px;
-    cursor: pointer;
-
-    color: white;
-    font-family: inherit;
-    font-size: 16px;
-    font-weight: 700;
-
-    background: linear-gradient(135deg, #22c55e, #15803d);
-    box-shadow: 0 10px 30px rgba(34,197,94,0.25);
-    transition: transform 0.2s ease;
-}
-
-.analyze-btn:hover {
-    transform: translateY(-50%) scale(1.04);
-}
-
-.analyze-btn:focus-visible,
 .analysis-close:focus-visible {
     outline: 3px solid #4ade80;
     outline-offset: 2px;
@@ -192,22 +161,4 @@
 .rank-good .rank-sub,
 .rank-poor .rank-sub {
     color: var(--text);
-}
-
-/* Narrow screens: no room beside the message, so stack the button below it */
-@media (max-width: 1000px) {
-    .analyze-btn {
-        position: static;
-        display: block;
-        margin: 14px auto 0;
-        transform: none;
-    }
-
-    .analyze-btn:hover {
-        transform: scale(1.04);
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .analyze-btn { transition: none; }
 }

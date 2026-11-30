@@ -1,0 +1,47 @@
+/* Home page (index.html) */
+@import url("../base.css");
+@import url("../buttons.css");
+
+.home-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.github-link {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    color: white;
+    opacity: 0.8;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 1000;
+}
+
+.github-link:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.home-container {
+    text-align: center;
+    padding: 50px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+.home-container h1 {
+    font-size: 54px;
+    margin-bottom: 10px;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
