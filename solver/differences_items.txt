@@ -1,0 +1,208 @@
+Comparing solvers for items
+
+Greedy guessed baked_potato in 4 steps (armor_stand, charcoal, item_frame, baked_potato)
+Entropy guessed baked_potato in 4 steps (armor_stand, raw_beef, diamond_horse_armor, baked_potato)
+
+Greedy guessed blaze_rod in 4 steps (armor_stand, charcoal, glistering_melon_slice, blaze_rod)
+Entropy guessed blaze_rod in 4 steps (armor_stand, raw_beef, diamond_horse_armor, blaze_rod)
+
+Greedy guessed bone in 3 steps (armor_stand, charcoal, bone)
+Entropy guessed bone in 4 steps (armor_stand, raw_beef, cooked_cod, bone)
+
+Greedy guessed bow in 5 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, bow)
+Entropy guessed bow in 6 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, armadillo_scute, bow)
+
+Greedy guessed cooked_chicken in 4 steps (armor_stand, charcoal, item_frame, cooked_chicken)
+Entropy guessed cooked_chicken in 4 steps (armor_stand, raw_beef, charcoal, cooked_chicken)
+
+Greedy guessed cooked_cod in 3 steps (armor_stand, charcoal, cooked_cod)
+Entropy guessed cooked_cod in 3 steps (armor_stand, raw_beef, cooked_cod)
+
+Greedy guessed cooked_porkchop in 4 steps (armor_stand, charcoal, cooked_cod, cooked_porkchop)
+Entropy guessed cooked_porkchop in 4 steps (armor_stand, raw_beef, cooked_cod, cooked_porkchop)
+
+Greedy guessed cooked_salmon in 4 steps (armor_stand, charcoal, item_frame, cooked_salmon)
+Entropy guessed cooked_salmon in 4 steps (armor_stand, raw_beef, diamond_horse_armor, cooked_salmon)
+
+Greedy guessed diamond_axe in 4 steps (armor_stand, glowstone_dust, flint_and_steel, diamond_axe)
+Entropy guessed diamond_axe in 4 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe)
+
+Greedy guessed diamond_boots in 3 steps (armor_stand, glowstone_dust, diamond_boots)
+Entropy guessed diamond_boots in 2 steps (armor_stand, diamond_boots)
+
+Greedy guessed diamond_chestplate in 4 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate)
+Entropy guessed diamond_chestplate in 3 steps (armor_stand, diamond_boots, diamond_chestplate)
+
+Greedy guessed diamond_helmet in 5 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet)
+Entropy guessed diamond_helmet in 4 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet)
+
+Greedy guessed diamond_hoe in 5 steps (armor_stand, glowstone_dust, flint_and_steel, diamond_axe, diamond_hoe)
+Entropy guessed diamond_hoe in 5 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, diamond_hoe)
+
+Greedy guessed diamond_leggings in 6 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings)
+Entropy guessed diamond_leggings in 5 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings)
+
+Greedy guessed diamond_pickaxe in 6 steps (armor_stand, glowstone_dust, flint_and_steel, diamond_axe, diamond_hoe, diamond_pickaxe)
+Entropy guessed diamond_pickaxe in 6 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, diamond_hoe, diamond_pickaxe)
+
+Greedy guessed diamond_shovel in 7 steps (armor_stand, glowstone_dust, flint_and_steel, diamond_axe, diamond_hoe, diamond_pickaxe, diamond_shovel)
+Entropy guessed diamond_shovel in 7 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, diamond_hoe, diamond_pickaxe, diamond_shovel)
+
+Greedy guessed diamond_sword in 8 steps (armor_stand, glowstone_dust, flint_and_steel, diamond_axe, diamond_hoe, diamond_pickaxe, diamond_shovel, diamond_sword)
+Entropy guessed diamond_sword in 8 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, diamond_hoe, diamond_pickaxe, diamond_shovel, diamond_sword)
+
+Greedy guessed feather in 3 steps (armor_stand, charcoal, feather)
+Entropy guessed feather in 5 steps (armor_stand, raw_beef, cooked_cod, cooked_porkchop, feather)
+
+Greedy guessed fishing_rod in 4 steps (armor_stand, glowstone_dust, diamond_boots, fishing_rod)
+Entropy guessed fishing_rod in 3 steps (armor_stand, diamond_boots, fishing_rod)
+
+Greedy guessed flint_and_steel in 3 steps (armor_stand, glowstone_dust, flint_and_steel)
+Entropy guessed flint_and_steel in 4 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel)
+
+Greedy guessed ghast_tear in 5 steps (armor_stand, charcoal, glistering_melon_slice, blaze_rod, ghast_tear)
+Entropy guessed ghast_tear in 5 steps (armor_stand, raw_beef, diamond_horse_armor, blaze_rod, ghast_tear)
+
+Greedy guessed golden_axe in 7 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, bow, bucket_of_cod, golden_axe)
+Entropy guessed golden_axe in 6 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_boots, golden_axe)
+
+Greedy guessed golden_boots in 4 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots)
+Entropy guessed golden_boots in 5 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_boots)
+
+Greedy guessed golden_chestplate in 5 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, golden_chestplate)
+Entropy guessed golden_chestplate in 6 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_boots, golden_chestplate)
+
+Greedy guessed golden_helmet in 6 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, golden_chestplate, golden_helmet)
+Entropy guessed golden_helmet in 7 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_boots, golden_chestplate, golden_helmet)
+
+Greedy guessed golden_hoe in 4 steps (armor_stand, glowstone_dust, flint_and_steel, golden_hoe)
+Entropy guessed golden_hoe in 5 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_hoe)
+
+Greedy guessed golden_leggings in 7 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, golden_chestplate, golden_helmet, golden_leggings)
+Entropy guessed golden_leggings in 8 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_boots, golden_chestplate, golden_helmet, golden_leggings)
+
+Greedy guessed golden_pickaxe in 5 steps (armor_stand, glowstone_dust, flint_and_steel, golden_hoe, golden_pickaxe)
+Entropy guessed golden_pickaxe in 6 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_hoe, golden_pickaxe)
+
+Greedy guessed golden_shovel in 6 steps (armor_stand, glowstone_dust, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel)
+Entropy guessed golden_shovel in 7 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel)
+
+Greedy guessed golden_sword in 8 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, golden_chestplate, golden_helmet, golden_leggings, golden_sword)
+Entropy guessed golden_sword in 9 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_boots, golden_chestplate, golden_helmet, golden_leggings, golden_sword)
+
+Greedy guessed green_dye in 3 steps (armor_stand, charcoal, green_dye)
+Entropy guessed green_dye in 4 steps (armor_stand, raw_beef, cooked_cod, green_dye)
+
+Greedy guessed gunpowder in 4 steps (armor_stand, charcoal, feather, gunpowder)
+Entropy guessed gunpowder in 6 steps (armor_stand, raw_beef, cooked_cod, cooked_porkchop, feather, gunpowder)
+
+Greedy guessed ink_sac in 4 steps (armor_stand, charcoal, bone, ink_sac)
+Entropy guessed ink_sac in 5 steps (armor_stand, raw_beef, cooked_cod, bone, ink_sac)
+
+Greedy guessed iron_axe in 7 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, bow, bucket_of_cod, iron_axe)
+Entropy guessed iron_axe in 7 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, armadillo_scute, bow, iron_axe)
+
+Greedy guessed iron_boots in 8 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, bow, bucket_of_cod, iron_axe, iron_boots)
+Entropy guessed iron_boots in 8 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, armadillo_scute, bow, iron_axe, iron_boots)
+
+Greedy guessed iron_chestplate in 7 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate)
+Entropy guessed iron_chestplate in 6 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate)
+
+Greedy guessed iron_helmet in 8 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet)
+Entropy guessed iron_helmet in 7 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet)
+
+Greedy guessed iron_leggings in 9 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings)
+Entropy guessed iron_leggings in 8 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings)
+
+Greedy guessed iron_pickaxe in 10 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe)
+Entropy guessed iron_pickaxe in 9 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe)
+
+Greedy guessed iron_shovel in 11 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel)
+Entropy guessed iron_shovel in 10 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel)
+
+Greedy guessed iron_sword in 12 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel, iron_sword)
+Entropy guessed iron_sword in 11 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel, iron_sword)
+
+Greedy guessed leather_boots in 6 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, bow, leather_boots)
+Entropy guessed leather_boots in 7 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, armadillo_scute, bow, leather_boots)
+
+Greedy guessed leather_cap in 13 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel, iron_sword, leather_cap)
+Entropy guessed leather_cap in 12 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel, iron_sword, leather_cap)
+
+Greedy guessed leather_pants in 14 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel, iron_sword, leather_cap, leather_pants)
+Entropy guessed leather_pants in 13 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel, iron_sword, leather_cap, leather_pants)
+
+Greedy guessed leather_tunic in 15 steps (armor_stand, glowstone_dust, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel, iron_sword, leather_cap, leather_pants, leather_tunic)
+Entropy guessed leather_tunic in 14 steps (armor_stand, diamond_boots, diamond_chestplate, diamond_helmet, diamond_leggings, iron_chestplate, iron_helmet, iron_leggings, iron_pickaxe, iron_shovel, iron_sword, leather_cap, leather_pants, leather_tunic)
+
+Greedy guessed music_disc_pigstep in 3 steps (armor_stand, flow_banner_pattern, music_disc_pigstep)
+Entropy guessed music_disc_pigstep in 4 steps (armor_stand, flow_banner_pattern, music_disc_otherside, music_disc_pigstep)
+
+Greedy guessed music_disc_otherside in 4 steps (armor_stand, flow_banner_pattern, music_disc_pigstep, music_disc_otherside)
+Entropy guessed music_disc_otherside in 3 steps (armor_stand, flow_banner_pattern, music_disc_otherside)
+
+Greedy guessed nether_brick in 4 steps (armor_stand, charcoal, item_frame, nether_brick)
+Entropy guessed nether_brick in 3 steps (armor_stand, raw_beef, nether_brick)
+
+Greedy guessed pufferfish_(item) in 4 steps (armor_stand, charcoal, glistering_melon_slice, pufferfish_(item))
+Entropy guessed pufferfish_(item) in 4 steps (armor_stand, raw_beef, diamond_horse_armor, pufferfish_(item))
+
+Greedy guessed raw_beef in 4 steps (armor_stand, charcoal, glistering_melon_slice, raw_beef)
+Entropy guessed raw_beef in 2 steps (armor_stand, raw_beef)
+
+Greedy guessed raw_chicken in 4 steps (armor_stand, charcoal, glistering_melon_slice, raw_chicken)
+Entropy guessed raw_chicken in 4 steps (armor_stand, raw_beef, charcoal, raw_chicken)
+
+Greedy guessed raw_cod in 4 steps (armor_stand, charcoal, feather, raw_cod)
+Entropy guessed raw_cod in 4 steps (armor_stand, raw_beef, cooked_cod, raw_cod)
+
+Greedy guessed raw_porkchop in 5 steps (armor_stand, charcoal, feather, gunpowder, raw_porkchop)
+Entropy guessed raw_porkchop in 3 steps (armor_stand, raw_beef, raw_porkchop)
+
+Greedy guessed raw_salmon in 4 steps (armor_stand, charcoal, glistering_melon_slice, raw_salmon)
+Entropy guessed raw_salmon in 5 steps (armor_stand, raw_beef, diamond_horse_armor, cooked_salmon, raw_salmon)
+
+Greedy guessed rotten_flesh in 5 steps (armor_stand, charcoal, glistering_melon_slice, raw_beef, rotten_flesh)
+Entropy guessed rotten_flesh in 5 steps (armor_stand, raw_beef, charcoal, raw_chicken, rotten_flesh)
+
+Greedy guessed saddle in 7 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, bow, leather_boots, saddle)
+Entropy guessed saddle in 8 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, armadillo_scute, bow, leather_boots, saddle)
+
+Greedy guessed shears in 3 steps (armor_stand, glowstone_dust, shears)
+Entropy guessed shears in 4 steps (armor_stand, diamond_boots, fishing_rod, shears)
+
+Greedy guessed spider_eye in 4 steps (armor_stand, charcoal, glistering_melon_slice, spider_eye)
+Entropy guessed spider_eye in 3 steps (armor_stand, raw_beef, spider_eye)
+
+Greedy guessed steak in 4 steps (armor_stand, charcoal, item_frame, steak)
+Entropy guessed steak in 5 steps (armor_stand, raw_beef, charcoal, cooked_chicken, steak)
+
+Greedy guessed stone_axe in 5 steps (armor_stand, glowstone_dust, flint_and_steel, diamond_axe, stone_axe)
+Entropy guessed stone_axe in 6 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, armadillo_scute, stone_axe)
+
+Greedy guessed stone_hoe in 6 steps (armor_stand, glowstone_dust, flint_and_steel, diamond_axe, stone_axe, stone_hoe)
+Entropy guessed stone_hoe in 7 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, armadillo_scute, stone_axe, stone_hoe)
+
+Greedy guessed stone_pickaxe in 6 steps (armor_stand, glowstone_dust, flint_and_steel, diamond_axe, stone_axe, stone_pickaxe)
+Entropy guessed stone_pickaxe in 7 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, armadillo_scute, stone_axe, stone_pickaxe)
+
+Greedy guessed stone_shovel in 7 steps (armor_stand, glowstone_dust, flint_and_steel, diamond_axe, stone_axe, stone_hoe, stone_shovel)
+Entropy guessed stone_shovel in 8 steps (armor_stand, diamond_boots, bucket_of_cod, diamond_axe, armadillo_scute, stone_axe, stone_hoe, stone_shovel)
+
+Greedy guessed stone_sword in 8 steps (armor_stand, glowstone_dust, diamond_boots, golden_boots, bow, bucket_of_cod, golden_axe, stone_sword)
+Entropy guessed stone_sword in 7 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_boots, golden_axe, stone_sword)
+
+Greedy guessed tropical_fish_(item) in 5 steps (armor_stand, charcoal, glistering_melon_slice, pufferfish_(item), tropical_fish_(item))
+Entropy guessed tropical_fish_(item) in 5 steps (armor_stand, raw_beef, diamond_horse_armor, pufferfish_(item), tropical_fish_(item))
+
+Greedy guessed wooden_axe in 7 steps (armor_stand, glowstone_dust, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel, wooden_axe)
+Entropy guessed wooden_axe in 8 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel, wooden_axe)
+
+Greedy guessed wooden_hoe in 8 steps (armor_stand, glowstone_dust, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel, wooden_axe, wooden_hoe)
+Entropy guessed wooden_hoe in 9 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel, wooden_axe, wooden_hoe)
+
+Greedy guessed wooden_pickaxe in 9 steps (armor_stand, glowstone_dust, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel, wooden_axe, wooden_hoe, wooden_pickaxe)
+Entropy guessed wooden_pickaxe in 10 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel, wooden_axe, wooden_hoe, wooden_pickaxe)
+
+Greedy guessed wooden_shovel in 10 steps (armor_stand, glowstone_dust, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel, wooden_axe, wooden_hoe, wooden_pickaxe, wooden_shovel)
+Entropy guessed wooden_shovel in 11 steps (armor_stand, diamond_boots, bucket_of_cod, flint_and_steel, golden_hoe, golden_pickaxe, golden_shovel, wooden_axe, wooden_hoe, wooden_pickaxe, wooden_shovel)

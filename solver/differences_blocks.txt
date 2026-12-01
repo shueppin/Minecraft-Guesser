@@ -1,0 +1,361 @@
+Comparing solvers for blocks
+
+Greedy guessed azalea in 4 steps (brick_wall, bush, pink_petals, azalea)
+Entropy guessed azalea in 3 steps (brick_wall, pitcher_plant, azalea)
+
+Greedy guessed big_dripleaf in 3 steps (brick_wall, bush, big_dripleaf)
+Entropy guessed big_dripleaf in 3 steps (brick_wall, pitcher_plant, big_dripleaf)
+
+Greedy guessed blackstone in 4 steps (brick_wall, chiseled_resin_bricks, tuff, blackstone)
+Entropy guessed blackstone in 3 steps (brick_wall, chiseled_tuff, blackstone)
+
+Greedy guessed blackstone_stairs in 3 steps (brick_wall, chiseled_resin_bricks, blackstone_stairs)
+Entropy guessed blackstone_stairs in 3 steps (brick_wall, chiseled_tuff, blackstone_stairs)
+
+Greedy guessed bush in 2 steps (brick_wall, bush)
+Entropy guessed bush in 3 steps (brick_wall, pitcher_plant, bush)
+
+Greedy guessed cactus in 3 steps (brick_wall, flower_pot, cactus)
+Entropy guessed cactus in 3 steps (brick_wall, glass_pane, cactus)
+
+Greedy guessed cactus_flower in 3 steps (brick_wall, bush, cactus_flower)
+Entropy guessed cactus_flower in 3 steps (brick_wall, pitcher_plant, cactus_flower)
+
+Greedy guessed carved_pumpkin in 3 steps (brick_wall, mycelium, carved_pumpkin)
+Entropy guessed carved_pumpkin in 3 steps (brick_wall, soul_sand, carved_pumpkin)
+
+Greedy guessed chiseled_cinnabar in 3 steps (brick_wall, chiseled_resin_bricks, chiseled_cinnabar)
+Entropy guessed chiseled_cinnabar in 3 steps (brick_wall, chiseled_tuff, chiseled_cinnabar)
+
+Greedy guessed chiseled_polished_blackstone in 5 steps (brick_wall, chiseled_resin_bricks, tuff, blackstone, chiseled_polished_blackstone)
+Entropy guessed chiseled_polished_blackstone in 4 steps (brick_wall, chiseled_tuff, blackstone, chiseled_polished_blackstone)
+
+Greedy guessed chiseled_resin_bricks in 2 steps (brick_wall, chiseled_resin_bricks)
+Entropy guessed chiseled_resin_bricks in 4 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_resin_bricks)
+
+Greedy guessed chiseled_sulfur in 4 steps (brick_wall, chiseled_resin_bricks, chiseled_cinnabar, chiseled_sulfur)
+Entropy guessed chiseled_sulfur in 4 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_sulfur)
+
+Greedy guessed chiseled_tuff in 4 steps (brick_wall, chiseled_resin_bricks, tuff, chiseled_tuff)
+Entropy guessed chiseled_tuff in 2 steps (brick_wall, chiseled_tuff)
+
+Greedy guessed chiseled_tuff_bricks in 5 steps (brick_wall, chiseled_resin_bricks, tuff, chiseled_tuff, chiseled_tuff_bricks)
+Entropy guessed chiseled_tuff_bricks in 3 steps (brick_wall, chiseled_tuff, chiseled_tuff_bricks)
+
+Greedy guessed chorus_flower in 3 steps (brick_wall, flower_pot, chorus_flower)
+Entropy guessed chorus_flower in 3 steps (brick_wall, glass_pane, chorus_flower)
+
+Greedy guessed chorus_plant in 4 steps (brick_wall, flower_pot, chorus_flower, chorus_plant)
+Entropy guessed chorus_plant in 4 steps (brick_wall, glass_pane, chorus_flower, chorus_plant)
+
+Greedy guessed cinnabar in 5 steps (brick_wall, chiseled_resin_bricks, chiseled_cinnabar, chiseled_sulfur, cinnabar)
+Entropy guessed cinnabar in 5 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_sulfur, cinnabar)
+
+Greedy guessed cinnabar_brick_slab in 3 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab)
+Entropy guessed cinnabar_brick_slab in 3 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab)
+
+Greedy guessed cinnabar_brick_stairs in 4 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs)
+Entropy guessed cinnabar_brick_stairs in 4 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs)
+
+Greedy guessed cinnabar_bricks in 6 steps (brick_wall, chiseled_resin_bricks, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks)
+Entropy guessed cinnabar_bricks in 6 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks)
+
+Greedy guessed cinnabar_slab in 5 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab)
+Entropy guessed cinnabar_slab in 5 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab)
+
+Greedy guessed cinnabar_stairs in 6 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs)
+Entropy guessed cinnabar_stairs in 6 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs)
+
+Greedy guessed clay in 3 steps (brick_wall, mycelium, clay)
+Entropy guessed clay in 3 steps (brick_wall, soul_sand, clay)
+
+Greedy guessed coarse_dirt in 3 steps (brick_wall, mycelium, coarse_dirt)
+Entropy guessed coarse_dirt in 3 steps (brick_wall, soul_sand, coarse_dirt)
+
+Greedy guessed cocoa_beans in 4 steps (brick_wall, flower_pot, ladder, cocoa_beans)
+Entropy guessed cocoa_beans in 3 steps (brick_wall, glass_pane, cocoa_beans)
+
+Greedy guessed concrete_powder in 4 steps (brick_wall, mycelium, coarse_dirt, concrete_powder)
+Entropy guessed concrete_powder in 4 steps (brick_wall, soul_sand, coarse_dirt, concrete_powder)
+
+Greedy guessed coral in 3 steps (brick_wall, flower_pot, coral)
+Entropy guessed coral in 4 steps (brick_wall, glass_pane, redstone_comparator, coral)
+
+Greedy guessed coral_fan in 4 steps (brick_wall, flower_pot, coral, coral_fan)
+Entropy guessed coral_fan in 5 steps (brick_wall, glass_pane, redstone_comparator, coral, coral_fan)
+
+Greedy guessed cracked_polished_blackstone_bricks in 6 steps (brick_wall, chiseled_resin_bricks, tuff, blackstone, chiseled_polished_blackstone, cracked_polished_blackstone_bricks)
+Entropy guessed cracked_polished_blackstone_bricks in 5 steps (brick_wall, chiseled_tuff, blackstone, chiseled_polished_blackstone, cracked_polished_blackstone_bricks)
+
+Greedy guessed creeper_head in 3 steps (brick_wall, flower_pot, creeper_head)
+Entropy guessed creeper_head in 3 steps (brick_wall, glass_pane, creeper_head)
+
+Greedy guessed daylight_detector in 4 steps (brick_wall, flower_pot, chorus_flower, daylight_detector)
+Entropy guessed daylight_detector in 4 steps (brick_wall, glass_pane, seagrass, daylight_detector)
+
+Greedy guessed dead_coral in 4 steps (brick_wall, flower_pot, coral, dead_coral)
+Entropy guessed dead_coral in 5 steps (brick_wall, glass_pane, redstone_comparator, coral, dead_coral)
+
+Greedy guessed dead_coral_fan in 5 steps (brick_wall, flower_pot, coral, coral_fan, dead_coral_fan)
+Entropy guessed dead_coral_fan in 6 steps (brick_wall, glass_pane, redstone_comparator, coral, coral_fan, dead_coral_fan)
+
+Greedy guessed dirt in 3 steps (brick_wall, mycelium, dirt)
+Entropy guessed dirt in 3 steps (brick_wall, soul_sand, dirt)
+
+Greedy guessed dirt_path in 4 steps (brick_wall, flower_pot, chorus_flower, dirt_path)
+Entropy guessed dirt_path in 4 steps (brick_wall, glass_pane, chorus_flower, dirt_path)
+
+Greedy guessed dragon_head in 3 steps (brick_wall, flower_pot, dragon_head)
+Entropy guessed dragon_head in 4 steps (brick_wall, glass_pane, creeper_head, dragon_head)
+
+Greedy guessed eyeblossom in 4 steps (brick_wall, bush, pink_petals, eyeblossom)
+Entropy guessed eyeblossom in 4 steps (brick_wall, pitcher_plant, cactus_flower, eyeblossom)
+
+Greedy guessed farmland in 3 steps (brick_wall, mycelium, farmland)
+Entropy guessed farmland in 3 steps (brick_wall, soul_sand, farmland)
+
+Greedy guessed flower_pot in 2 steps (brick_wall, flower_pot)
+Entropy guessed flower_pot in 5 steps (brick_wall, glass_pane, redstone_comparator, string, flower_pot)
+
+Greedy guessed flowering_azalea in 5 steps (brick_wall, bush, pink_petals, azalea, flowering_azalea)
+Entropy guessed flowering_azalea in 4 steps (brick_wall, pitcher_plant, azalea, flowering_azalea)
+
+Greedy guessed gilded_blackstone in 7 steps (brick_wall, chiseled_resin_bricks, tuff, blackstone, chiseled_polished_blackstone, cracked_polished_blackstone_bricks, gilded_blackstone)
+Entropy guessed gilded_blackstone in 6 steps (brick_wall, chiseled_tuff, blackstone, chiseled_polished_blackstone, cracked_polished_blackstone_bricks, gilded_blackstone)
+
+Greedy guessed glass in 4 steps (brick_wall, flower_pot, cactus, glass)
+Entropy guessed glass in 3 steps (brick_wall, glass_pane, glass)
+
+Greedy guessed glass_pane in 4 steps (brick_wall, flower_pot, cactus, glass_pane)
+Entropy guessed glass_pane in 2 steps (brick_wall, glass_pane)
+
+Greedy guessed golden_dandelion in 3 steps (brick_wall, bush, golden_dandelion)
+Entropy guessed golden_dandelion in 4 steps (brick_wall, pitcher_plant, cactus_flower, golden_dandelion)
+
+Greedy guessed grass_block in 4 steps (brick_wall, mycelium, clay, grass_block)
+Entropy guessed grass_block in 4 steps (brick_wall, soul_sand, clay, grass_block)
+
+Greedy guessed gravel in 5 steps (brick_wall, mycelium, clay, grass_block, gravel)
+Entropy guessed gravel in 5 steps (brick_wall, soul_sand, clay, grass_block, gravel)
+
+Greedy guessed hanging_roots in 3 steps (brick_wall, bush, hanging_roots)
+Entropy guessed hanging_roots in 3 steps (brick_wall, pitcher_plant, hanging_roots)
+
+Greedy guessed kelp in 6 steps (brick_wall, flower_pot, coral, coral_fan, dead_coral_fan, kelp)
+Entropy guessed kelp in 7 steps (brick_wall, glass_pane, redstone_comparator, coral, coral_fan, dead_coral_fan, kelp)
+
+Greedy guessed ladder in 3 steps (brick_wall, flower_pot, ladder)
+Entropy guessed ladder in 3 steps (brick_wall, glass_pane, ladder)
+
+Greedy guessed leaf_litter in 4 steps (brick_wall, bush, cactus_flower, leaf_litter)
+Entropy guessed leaf_litter in 4 steps (brick_wall, pitcher_plant, cactus_flower, leaf_litter)
+
+Greedy guessed lever in 4 steps (brick_wall, flower_pot, cactus, lever)
+Entropy guessed lever in 4 steps (brick_wall, glass_pane, cactus, lever)
+
+Greedy guessed lily_pad in 3 steps (brick_wall, flower_pot, lily_pad)
+Entropy guessed lily_pad in 5 steps (brick_wall, glass_pane, redstone_comparator, string, lily_pad)
+
+Greedy guessed melon in 4 steps (brick_wall, mycelium, carved_pumpkin, melon)
+Entropy guessed melon in 4 steps (brick_wall, soul_sand, wither_skeleton_skull, melon)
+
+Greedy guessed mushroom_block in 3 steps (brick_wall, mycelium, mushroom_block)
+Entropy guessed mushroom_block in 3 steps (brick_wall, soul_sand, mushroom_block)
+
+Greedy guessed mycelium in 2 steps (brick_wall, mycelium)
+Entropy guessed mycelium in 3 steps (brick_wall, soul_sand, mycelium)
+
+Greedy guessed nether_wart in 4 steps (brick_wall, flower_pot, lily_pad, nether_wart)
+Entropy guessed nether_wart in 6 steps (brick_wall, glass_pane, redstone_comparator, string, lily_pad, nether_wart)
+
+Greedy guessed nether_wart_block in 3 steps (brick_wall, mycelium, nether_wart_block)
+Entropy guessed nether_wart_block in 4 steps (brick_wall, soul_sand, wither_skeleton_skull, nether_wart_block)
+
+Greedy guessed note_block in 4 steps (brick_wall, mycelium, carved_pumpkin, note_block)
+Entropy guessed note_block in 4 steps (brick_wall, soul_sand, wither_skeleton_skull, note_block)
+
+Greedy guessed pale_hanging_moss in 4 steps (brick_wall, bush, hanging_roots, pale_hanging_moss)
+Entropy guessed pale_hanging_moss in 4 steps (brick_wall, pitcher_plant, bush, pale_hanging_moss)
+
+Greedy guessed pale_moss_carpet in 4 steps (brick_wall, bush, big_dripleaf, pale_moss_carpet)
+Entropy guessed pale_moss_carpet in 3 steps (brick_wall, pitcher_plant, pale_moss_carpet)
+
+Greedy guessed pink_petals in 3 steps (brick_wall, bush, pink_petals)
+Entropy guessed pink_petals in 4 steps (brick_wall, pitcher_plant, azalea, pink_petals)
+
+Greedy guessed pitcher_plant in 5 steps (brick_wall, bush, pink_petals, eyeblossom, pitcher_plant)
+Entropy guessed pitcher_plant in 2 steps (brick_wall, pitcher_plant)
+
+Greedy guessed player_head in 4 steps (brick_wall, flower_pot, creeper_head, player_head)
+Entropy guessed player_head in 4 steps (brick_wall, glass_pane, creeper_head, player_head)
+
+Greedy guessed podzol in 4 steps (brick_wall, mycelium, coarse_dirt, podzol)
+Entropy guessed podzol in 4 steps (brick_wall, soul_sand, coarse_dirt, podzol)
+
+Greedy guessed polished_blackstone_brick_stairs in 4 steps (brick_wall, chiseled_resin_bricks, blackstone_stairs, polished_blackstone_brick_stairs)
+Entropy guessed polished_blackstone_brick_stairs in 4 steps (brick_wall, chiseled_tuff, blackstone_stairs, polished_blackstone_brick_stairs)
+
+Greedy guessed polished_blackstone_bricks in 8 steps (brick_wall, chiseled_resin_bricks, tuff, blackstone, chiseled_polished_blackstone, cracked_polished_blackstone_bricks, gilded_blackstone, polished_blackstone_bricks)
+Entropy guessed polished_blackstone_bricks in 7 steps (brick_wall, chiseled_tuff, blackstone, chiseled_polished_blackstone, cracked_polished_blackstone_bricks, gilded_blackstone, polished_blackstone_bricks)
+
+Greedy guessed polished_cinnabar in 7 steps (brick_wall, chiseled_resin_bricks, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar)
+Entropy guessed polished_cinnabar in 7 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar)
+
+Greedy guessed polished_cinnabar_slab in 7 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab)
+Entropy guessed polished_cinnabar_slab in 7 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab)
+
+Greedy guessed polished_cinnabar_stairs in 8 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs)
+Entropy guessed polished_cinnabar_stairs in 8 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs)
+
+Greedy guessed polished_sulfur in 8 steps (brick_wall, chiseled_resin_bricks, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar, polished_sulfur)
+Entropy guessed polished_sulfur in 8 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar, polished_sulfur)
+
+Greedy guessed polished_sulfur_slab in 9 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab)
+Entropy guessed polished_sulfur_slab in 9 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab)
+
+Greedy guessed polished_sulfur_stairs in 10 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs)
+Entropy guessed polished_sulfur_stairs in 10 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs)
+
+Greedy guessed polished_tuff in 6 steps (brick_wall, chiseled_resin_bricks, tuff, chiseled_tuff, chiseled_tuff_bricks, polished_tuff)
+Entropy guessed polished_tuff in 4 steps (brick_wall, chiseled_tuff, chiseled_tuff_bricks, polished_tuff)
+
+Greedy guessed polished_tuff_slab in 4 steps (brick_wall, chiseled_resin_bricks, blackstone_stairs, polished_tuff_slab)
+Entropy guessed polished_tuff_slab in 3 steps (brick_wall, chiseled_tuff, polished_tuff_slab)
+
+Greedy guessed polished_tuff_stairs in 5 steps (brick_wall, chiseled_resin_bricks, blackstone_stairs, polished_tuff_slab, polished_tuff_stairs)
+Entropy guessed polished_tuff_stairs in 4 steps (brick_wall, chiseled_tuff, polished_tuff_slab, polished_tuff_stairs)
+
+Greedy guessed potent_sulfur in 9 steps (brick_wall, chiseled_resin_bricks, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar, polished_sulfur, potent_sulfur)
+Entropy guessed potent_sulfur in 9 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar, polished_sulfur, potent_sulfur)
+
+Greedy guessed pumpkin in 3 steps (brick_wall, mycelium, pumpkin)
+Entropy guessed pumpkin in 3 steps (brick_wall, soul_sand, pumpkin)
+
+Greedy guessed red_mushroom in 5 steps (brick_wall, flower_pot, lily_pad, redstone_dust, red_mushroom)
+Entropy guessed red_mushroom in 4 steps (brick_wall, glass_pane, redstone_dust, red_mushroom)
+
+Greedy guessed red_sand in 5 steps (brick_wall, mycelium, coarse_dirt, podzol, red_sand)
+Entropy guessed red_sand in 5 steps (brick_wall, soul_sand, coarse_dirt, podzol, red_sand)
+
+Greedy guessed redstone_comparator in 4 steps (brick_wall, flower_pot, coral, redstone_comparator)
+Entropy guessed redstone_comparator in 3 steps (brick_wall, glass_pane, redstone_comparator)
+
+Greedy guessed redstone_dust in 4 steps (brick_wall, flower_pot, lily_pad, redstone_dust)
+Entropy guessed redstone_dust in 3 steps (brick_wall, glass_pane, redstone_dust)
+
+Greedy guessed redstone_repeater in 5 steps (brick_wall, flower_pot, lily_pad, redstone_dust, redstone_repeater)
+Entropy guessed redstone_repeater in 4 steps (brick_wall, glass_pane, redstone_dust, redstone_repeater)
+
+Greedy guessed resin_brick_slab in 3 steps (brick_wall, chiseled_resin_bricks, resin_brick_slab)
+Entropy guessed resin_brick_slab in 4 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, resin_brick_slab)
+
+Greedy guessed resin_brick_stairs in 4 steps (brick_wall, chiseled_resin_bricks, resin_brick_slab, resin_brick_stairs)
+Entropy guessed resin_brick_stairs in 5 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, resin_brick_slab, resin_brick_stairs)
+
+Greedy guessed resin_bricks in 3 steps (brick_wall, chiseled_resin_bricks, resin_bricks)
+Entropy guessed resin_bricks in 5 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_resin_bricks, resin_bricks)
+
+Greedy guessed sand in 4 steps (brick_wall, mycelium, dirt, sand)
+Entropy guessed sand in 4 steps (brick_wall, soul_sand, dirt, sand)
+
+Greedy guessed sapling in 6 steps (brick_wall, flower_pot, lily_pad, redstone_dust, red_mushroom, sapling)
+Entropy guessed sapling in 5 steps (brick_wall, glass_pane, redstone_dust, red_mushroom, sapling)
+
+Greedy guessed seagrass in 3 steps (brick_wall, flower_pot, seagrass)
+Entropy guessed seagrass in 3 steps (brick_wall, glass_pane, seagrass)
+
+Greedy guessed shelf_mushroom in 4 steps (brick_wall, bush, golden_dandelion, shelf_mushroom)
+Entropy guessed shelf_mushroom in 5 steps (brick_wall, pitcher_plant, cactus_flower, golden_dandelion, shelf_mushroom)
+
+Greedy guessed skeleton_skull in 5 steps (brick_wall, flower_pot, creeper_head, player_head, skeleton_skull)
+Entropy guessed skeleton_skull in 5 steps (brick_wall, glass_pane, creeper_head, player_head, skeleton_skull)
+
+Greedy guessed slime_block in 3 steps (brick_wall, mycelium, slime_block)
+Entropy guessed slime_block in 3 steps (brick_wall, soul_sand, slime_block)
+
+Greedy guessed small_dripleaf in 4 steps (brick_wall, bush, hanging_roots, small_dripleaf)
+Entropy guessed small_dripleaf in 4 steps (brick_wall, pitcher_plant, hanging_roots, small_dripleaf)
+
+Greedy guessed snow in 4 steps (brick_wall, flower_pot, ladder, snow)
+Entropy guessed snow in 3 steps (brick_wall, glass_pane, snow)
+
+Greedy guessed snow_block in 4 steps (brick_wall, mycelium, dirt, snow_block)
+Entropy guessed snow_block in 3 steps (brick_wall, soul_sand, snow_block)
+
+Greedy guessed sponge in 3 steps (brick_wall, mycelium, sponge)
+Entropy guessed sponge in 3 steps (brick_wall, soul_sand, sponge)
+
+Greedy guessed stained_glass in 4 steps (brick_wall, flower_pot, dragon_head, stained_glass)
+Entropy guessed stained_glass in 3 steps (brick_wall, glass_pane, stained_glass)
+
+Greedy guessed stained_glass_pane in 5 steps (brick_wall, flower_pot, dragon_head, stained_glass, stained_glass_pane)
+Entropy guessed stained_glass_pane in 4 steps (brick_wall, glass_pane, stained_glass, stained_glass_pane)
+
+Greedy guessed string in 4 steps (brick_wall, flower_pot, lily_pad, string)
+Entropy guessed string in 4 steps (brick_wall, glass_pane, redstone_comparator, string)
+
+Greedy guessed structure_void in 4 steps (brick_wall, flower_pot, seagrass, structure_void)
+Entropy guessed structure_void in 4 steps (brick_wall, glass_pane, seagrass, structure_void)
+
+Greedy guessed sugar_cane in 6 steps (brick_wall, flower_pot, lily_pad, redstone_dust, redstone_repeater, sugar_cane)
+Entropy guessed sugar_cane in 5 steps (brick_wall, glass_pane, redstone_dust, redstone_repeater, sugar_cane)
+
+Greedy guessed sulfur in 10 steps (brick_wall, chiseled_resin_bricks, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar, polished_sulfur, potent_sulfur, sulfur)
+Entropy guessed sulfur in 10 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar, polished_sulfur, potent_sulfur, sulfur)
+
+Greedy guessed sulfur_brick_slab in 11 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs, sulfur_brick_slab)
+Entropy guessed sulfur_brick_slab in 11 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs, sulfur_brick_slab)
+
+Greedy guessed sulfur_brick_stairs in 12 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs, sulfur_brick_slab, sulfur_brick_stairs)
+Entropy guessed sulfur_brick_stairs in 12 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs, sulfur_brick_slab, sulfur_brick_stairs)
+
+Greedy guessed sulfur_bricks in 11 steps (brick_wall, chiseled_resin_bricks, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar, polished_sulfur, potent_sulfur, sulfur, sulfur_bricks)
+Entropy guessed sulfur_bricks in 11 steps (brick_wall, chiseled_tuff, chiseled_cinnabar, chiseled_sulfur, cinnabar, cinnabar_bricks, polished_cinnabar, polished_sulfur, potent_sulfur, sulfur, sulfur_bricks)
+
+Greedy guessed sulfur_slab in 13 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs, sulfur_brick_slab, sulfur_brick_stairs, sulfur_slab)
+Entropy guessed sulfur_slab in 13 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs, sulfur_brick_slab, sulfur_brick_stairs, sulfur_slab)
+
+Greedy guessed sulfur_stairs in 14 steps (brick_wall, chiseled_resin_bricks, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs, sulfur_brick_slab, sulfur_brick_stairs, sulfur_slab, sulfur_stairs)
+Entropy guessed sulfur_stairs in 14 steps (brick_wall, chiseled_tuff, cinnabar_brick_slab, cinnabar_brick_stairs, cinnabar_slab, cinnabar_stairs, polished_cinnabar_slab, polished_cinnabar_stairs, polished_sulfur_slab, polished_sulfur_stairs, sulfur_brick_slab, sulfur_brick_stairs, sulfur_slab, sulfur_stairs)
+
+Greedy guessed torchflower in 4 steps (brick_wall, bush, pink_petals, torchflower)
+Entropy guessed torchflower in 5 steps (brick_wall, pitcher_plant, azalea, pink_petals, torchflower)
+
+Greedy guessed tripwire_hook in 5 steps (brick_wall, flower_pot, lily_pad, string, tripwire_hook)
+Entropy guessed tripwire_hook in 5 steps (brick_wall, glass_pane, redstone_comparator, string, tripwire_hook)
+
+Greedy guessed tuff in 3 steps (brick_wall, chiseled_resin_bricks, tuff)
+Entropy guessed tuff in 4 steps (brick_wall, chiseled_tuff, blackstone, tuff)
+
+Greedy guessed tuff_brick_slab in 6 steps (brick_wall, chiseled_resin_bricks, blackstone_stairs, polished_tuff_slab, polished_tuff_stairs, tuff_brick_slab)
+Entropy guessed tuff_brick_slab in 5 steps (brick_wall, chiseled_tuff, polished_tuff_slab, polished_tuff_stairs, tuff_brick_slab)
+
+Greedy guessed tuff_brick_stairs in 7 steps (brick_wall, chiseled_resin_bricks, blackstone_stairs, polished_tuff_slab, polished_tuff_stairs, tuff_brick_slab, tuff_brick_stairs)
+Entropy guessed tuff_brick_stairs in 6 steps (brick_wall, chiseled_tuff, polished_tuff_slab, polished_tuff_stairs, tuff_brick_slab, tuff_brick_stairs)
+
+Greedy guessed tuff_bricks in 7 steps (brick_wall, chiseled_resin_bricks, tuff, chiseled_tuff, chiseled_tuff_bricks, polished_tuff, tuff_bricks)
+Entropy guessed tuff_bricks in 5 steps (brick_wall, chiseled_tuff, chiseled_tuff_bricks, polished_tuff, tuff_bricks)
+
+Greedy guessed tuff_slab in 8 steps (brick_wall, chiseled_resin_bricks, blackstone_stairs, polished_tuff_slab, polished_tuff_stairs, tuff_brick_slab, tuff_brick_stairs, tuff_slab)
+Entropy guessed tuff_slab in 7 steps (brick_wall, chiseled_tuff, polished_tuff_slab, polished_tuff_stairs, tuff_brick_slab, tuff_brick_stairs, tuff_slab)
+
+Greedy guessed tuff_stairs in 9 steps (brick_wall, chiseled_resin_bricks, blackstone_stairs, polished_tuff_slab, polished_tuff_stairs, tuff_brick_slab, tuff_brick_stairs, tuff_slab, tuff_stairs)
+Entropy guessed tuff_stairs in 8 steps (brick_wall, chiseled_tuff, polished_tuff_slab, polished_tuff_stairs, tuff_brick_slab, tuff_brick_stairs, tuff_slab, tuff_stairs)
+
+Greedy guessed turtle_egg in 4 steps (brick_wall, flower_pot, dragon_head, turtle_egg)
+Entropy guessed turtle_egg in 4 steps (brick_wall, glass_pane, creeper_head, turtle_egg)
+
+Greedy guessed wildflowers in 5 steps (brick_wall, bush, cactus_flower, leaf_litter, wildflowers)
+Entropy guessed wildflowers in 5 steps (brick_wall, pitcher_plant, cactus_flower, leaf_litter, wildflowers)
+
+Greedy guessed wither_skeleton_skull in 4 steps (brick_wall, mycelium, nether_wart_block, wither_skeleton_skull)
+Entropy guessed wither_skeleton_skull in 3 steps (brick_wall, soul_sand, wither_skeleton_skull)
+
+Greedy guessed wooden_button in 3 steps (brick_wall, flower_pot, wooden_button)
+Entropy guessed wooden_button in 4 steps (brick_wall, glass_pane, chorus_flower, wooden_button)
+
+Greedy guessed wooden_pressure_plate in 4 steps (brick_wall, flower_pot, ladder, wooden_pressure_plate)
+Entropy guessed wooden_pressure_plate in 4 steps (brick_wall, glass_pane, ladder, wooden_pressure_plate)
+
+Greedy guessed zombie_head in 6 steps (brick_wall, flower_pot, creeper_head, player_head, skeleton_skull, zombie_head)
+Entropy guessed zombie_head in 6 steps (brick_wall, glass_pane, creeper_head, player_head, skeleton_skull, zombie_head)
