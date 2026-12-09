@@ -1,7 +1,7 @@
 {
     "acacia_leaves": {
         "name": "Acacia Leaves",
-        "image_url": "https://minecraft.wiki/images/thumb/Acacia_Leaves.png/150px-Acacia_Leaves.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Acacia_Leaves_JE2.png/150px-Acacia_Leaves_JE2.png",
         "initial_release": "1.7.2",
         "blast_resistance": 0.2,
         "fire_catch": true,
@@ -173,7 +173,7 @@
     },
     "azalea_leaves": {
         "name": "Azalea Leaves",
-        "image_url": "https://minecraft.wiki/images/thumb/Azalea_Leaves.png/150px-Azalea_Leaves.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Azalea_Leaves_JE1.png/150px-Azalea_Leaves_JE1.png",
         "initial_release": "1.17",
         "blast_resistance": 0.2,
         "fire_catch": true,
@@ -448,7 +448,7 @@
     },
     "birch_leaves": {
         "name": "Birch Leaves",
-        "image_url": "https://minecraft.wiki/images/thumb/Birch_Leaves.png/150px-Birch_Leaves.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Birch_Leaves_JE2.png/150px-Birch_Leaves_JE2.png",
         "initial_release": "Beta 1.2",
         "blast_resistance": 0.2,
         "fire_catch": true,
@@ -984,13 +984,13 @@
         "flammable": false,
         "hardness": 0.5,
         "luminous": false,
-        "map_color": "",
+        "map_color": "ICE",
         "renewable": true,
         "stackable": 64,
         "tool": [
             "Pickaxe"
         ],
-        "transparent": "Unknown"
+        "transparent": "Partial"
     },
     "brown_mushroom": {
         "name": "Brown Mushroom",
@@ -1110,6 +1110,74 @@
             "Pickaxe"
         ],
         "transparent": false
+    },
+    "calcite_pillar": {
+        "name": "Calcite Pillar",
+        "image_url": "https://minecraft.wiki/images/thumb/Calcite_Pillar_%28UD%29_JE1_BE1.png/150px-Calcite_Pillar_%28UD%29_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": false
+    },
+    "calcite_slab": {
+        "name": "Calcite Slab",
+        "image_url": "https://minecraft.wiki/images/thumb/Calcite_Slab_JE1_BE1.png/150px-Calcite_Slab_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": "Partial"
+    },
+    "calcite_stairs": {
+        "name": "Calcite Stairs",
+        "image_url": "https://minecraft.wiki/images/thumb/Calcite_Stairs_%28N%29_JE1_BE1.png/150px-Calcite_Stairs_%28N%29_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": "Partial"
+    },
+    "calcite_wall": {
+        "name": "Calcite Wall",
+        "image_url": "https://minecraft.wiki/images/thumb/Calcite_Wall_%28ewU%29_JE1.png/150px-Calcite_Wall_%28ewU%29_JE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": true
     },
     "calibrated_sculk_sensor": {
         "name": "Calibrated Sculk Sensor",
@@ -1351,6 +1419,23 @@
         ],
         "transparent": false
     },
+    "chiseled_packed_ice": {
+        "name": "Chiseled Packed Ice",
+        "image_url": "https://minecraft.wiki/images/thumb/Chiseled_Packed_Ice_JE1_BE1.png/150px-Chiseled_Packed_Ice_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.5,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.5,
+        "luminous": false,
+        "map_color": "ICE",
+        "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": false
+    },
     "chiseled_polished_blackstone": {
         "name": "Chiseled Polished Blackstone",
         "image_url": "https://minecraft.wiki/images/thumb/Chiseled_Polished_Blackstone_JE1_BE1.png/150px-Chiseled_Polished_Blackstone_JE1_BE1.png",
@@ -1430,6 +1515,23 @@
         "luminous": false,
         "map_color": "SAND",
         "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": false
+    },
+    "chiseled_soulshale": {
+        "name": "Chiseled Soulshale",
+        "image_url": "https://minecraft.wiki/images/thumb/Chiseled_Soulshale_JE1_BE1.png/150px-Chiseled_Soulshale_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 6.0,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 2.0,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
         "stackable": 64,
         "tool": [
             "Pickaxe"
@@ -2113,7 +2215,7 @@
         "renewable": true,
         "stackable": 64,
         "tool": [
-            "Any"
+            "Pickaxe"
         ],
         "transparent": true
     },
@@ -2612,7 +2714,7 @@
     },
     "dark_oak_leaves": {
         "name": "Dark Oak Leaves",
-        "image_url": "https://minecraft.wiki/images/thumb/Dark_Oak_Leaves.png/150px-Dark_Oak_Leaves.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Dark_Oak_Leaves_JE2.png/150px-Dark_Oak_Leaves_JE2.png",
         "initial_release": "1.7.2",
         "blast_resistance": 0.2,
         "fire_catch": true,
@@ -3243,7 +3345,7 @@
     },
     "end_portal_(block)": {
         "name": "End Portal (block)",
-        "image_url": "https://minecraft.wiki/images/thumb/End_Portal_JE7.gif/150px-End_Portal_JE7.gif",
+        "image_url": "https://minecraft.wiki/images/thumb/End_Portal_JE8.gif/150px-End_Portal_JE8.gif",
         "initial_release": "1.0.0",
         "blast_resistance": 3600000.0,
         "fire_catch": false,
@@ -4026,14 +4128,14 @@
     },
     "ice_crystal": {
         "name": "Ice Crystal",
-        "image_url": "https://minecraft.wiki/images/thumb/Ice_Crystal_%28U%29_JE1.png/150px-Ice_Crystal_%28U%29_JE1.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Ice_Crystal_%28U%29_JE1_BE2.png/150px-Ice_Crystal_%28U%29_JE1_BE2.png",
         "initial_release": "26.4",
         "blast_resistance": 1.5,
         "fire_catch": false,
         "flammable": false,
         "hardness": 1.5,
         "luminous": true,
-        "map_color": "",
+        "map_color": "ICE",
         "renewable": true,
         "stackable": 64,
         "tool": [
@@ -4050,7 +4152,7 @@
         "flammable": false,
         "hardness": 0.5,
         "luminous": false,
-        "map_color": "",
+        "map_color": "COLOR_LIGHT_BLUE",
         "renewable": true,
         "stackable": 64,
         "tool": [
@@ -4196,7 +4298,7 @@
     },
     "jukebox": {
         "name": "Jukebox",
-        "image_url": "https://minecraft.wiki/images/thumb/Jukebox_JE2_BE2.png/150px-Jukebox_JE2_BE2.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Jukebox_JE4_BE4.png/150px-Jukebox_JE4_BE4.png",
         "initial_release": "Alpha 1.0.14",
         "blast_resistance": 6.0,
         "fire_catch": true,
@@ -4213,7 +4315,7 @@
     },
     "jungle_leaves": {
         "name": "Jungle Leaves",
-        "image_url": "https://minecraft.wiki/images/thumb/Jungle_Leaves.png/150px-Jungle_Leaves.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Jungle_Leaves_JE2.png/150px-Jungle_Leaves_JE2.png",
         "initial_release": "1.2.1",
         "blast_resistance": 0.2,
         "fire_catch": true,
@@ -4487,7 +4589,7 @@
     },
     "mangrove_leaves": {
         "name": "Mangrove Leaves",
-        "image_url": "https://minecraft.wiki/images/thumb/Mangrove_Leaves.png/150px-Mangrove_Leaves.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Mangrove_Leaves_JE2.png/150px-Mangrove_Leaves_JE2.png",
         "initial_release": "1.19",
         "blast_resistance": 0.2,
         "fire_catch": true,
@@ -4648,7 +4750,7 @@
         "blast_resistance": 6.0,
         "fire_catch": false,
         "flammable": false,
-        "hardness": 2.0,
+        "hardness": 1.5,
         "luminous": false,
         "map_color": "STONE",
         "renewable": true,
@@ -5085,7 +5187,7 @@
     },
     "oak_leaves": {
         "name": "Oak Leaves",
-        "image_url": "https://minecraft.wiki/images/thumb/Oak_Leaves.png/150px-Oak_Leaves.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Oak_Leaves_JE4.png/150px-Oak_Leaves_JE4.png",
         "initial_release": "pre-alpha",
         "blast_resistance": 0.2,
         "fire_catch": true,
@@ -5140,6 +5242,74 @@
         "name": "Packed Ice",
         "image_url": "https://minecraft.wiki/images/thumb/Packed_Ice_JE2_BE3.png/150px-Packed_Ice_JE2_BE3.png",
         "initial_release": "1.7.2",
+        "blast_resistance": 0.5,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.5,
+        "luminous": false,
+        "map_color": "ICE",
+        "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": false
+    },
+    "packed_ice_brick_slab": {
+        "name": "Packed Ice Brick Slab",
+        "image_url": "https://minecraft.wiki/images/thumb/Packed_Ice_Brick_Slab_JE1_BE1.png/150px-Packed_Ice_Brick_Slab_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.5,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.5,
+        "luminous": false,
+        "map_color": "ICE",
+        "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": "Partial"
+    },
+    "packed_ice_brick_stairs": {
+        "name": "Packed Ice Brick Stairs",
+        "image_url": "https://minecraft.wiki/images/thumb/Packed_Ice_Brick_Stairs_%28N%29_JE1_BE1.png/150px-Packed_Ice_Brick_Stairs_%28N%29_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.5,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.5,
+        "luminous": false,
+        "map_color": "ICE",
+        "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": "Partial"
+    },
+    "packed_ice_brick_wall": {
+        "name": "Packed Ice Brick Wall",
+        "image_url": "https://minecraft.wiki/images/thumb/Packed_Ice_Brick_Wall_%28ewU%29_JE1.png/150px-Packed_Ice_Brick_Wall_%28ewU%29_JE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.5,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.5,
+        "luminous": false,
+        "map_color": "ICE",
+        "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": true
+    },
+    "packed_ice_bricks": {
+        "name": "Packed Ice Bricks",
+        "image_url": "https://minecraft.wiki/images/thumb/Packed_Ice_Bricks_JE1_BE1.png/150px-Packed_Ice_Bricks_JE1_BE1.png",
+        "initial_release": "26.4",
         "blast_resistance": 0.5,
         "fire_catch": false,
         "flammable": false,
@@ -5625,6 +5795,142 @@
         "luminous": false,
         "map_color": "COLOR_BLACK",
         "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": true
+    },
+    "polished_calcite": {
+        "name": "Polished Calcite",
+        "image_url": "https://minecraft.wiki/images/thumb/Polished_Calcite_JE1_BE1.png/150px-Polished_Calcite_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": false
+    },
+    "polished_calcite_brick_slab": {
+        "name": "Polished Calcite Brick Slab",
+        "image_url": "https://minecraft.wiki/images/thumb/Polished_Calcite_Brick_Slab_JE1_BE1.png/150px-Polished_Calcite_Brick_Slab_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": "Partial"
+    },
+    "polished_calcite_brick_stairs": {
+        "name": "Polished Calcite Brick Stairs",
+        "image_url": "https://minecraft.wiki/images/thumb/Polished_Calcite_Brick_Stairs_%28N%29_JE1_BE1.png/150px-Polished_Calcite_Brick_Stairs_%28N%29_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": "Partial"
+    },
+    "polished_calcite_brick_wall": {
+        "name": "Polished Calcite Brick Wall",
+        "image_url": "https://minecraft.wiki/images/thumb/Polished_Calcite_Brick_Wall_%28ewU%29_JE1.png/150px-Polished_Calcite_Brick_Wall_%28ewU%29_JE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": true
+    },
+    "polished_calcite_bricks": {
+        "name": "Polished Calcite Bricks",
+        "image_url": "https://minecraft.wiki/images/thumb/Polished_Calcite_Bricks_JE1_BE1.png/150px-Polished_Calcite_Bricks_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": false
+    },
+    "polished_calcite_slab": {
+        "name": "Polished Calcite Slab",
+        "image_url": "https://minecraft.wiki/images/thumb/Polished_Calcite_Slab_JE1_BE1.png/150px-Polished_Calcite_Slab_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": "Partial"
+    },
+    "polished_calcite_stairs": {
+        "name": "Polished Calcite Stairs",
+        "image_url": "https://minecraft.wiki/images/thumb/Polished_Calcite_Stairs_%28N%29_JE1_BE1.png/150px-Polished_Calcite_Stairs_%28N%29_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
+        "stackable": 64,
+        "tool": [
+            "Pickaxe"
+        ],
+        "transparent": "Partial"
+    },
+    "polished_calcite_wall": {
+        "name": "Polished Calcite Wall",
+        "image_url": "https://minecraft.wiki/images/thumb/Polished_Calcite_Wall_%28ewU%29_JE1.png/150px-Polished_Calcite_Wall_%28ewU%29_JE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.75,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.75,
+        "luminous": false,
+        "map_color": "",
+        "renewable": false,
         "stackable": 64,
         "tool": [
             "Pickaxe"
@@ -6638,7 +6944,7 @@
     },
     "redstone_repeater": {
         "name": "Redstone Repeater",
-        "image_url": "https://minecraft.wiki/images/thumb/Redstone_Repeater_%28S%29_JE5_BE2.png/150px-Redstone_Repeater_%28S%29_JE5_BE2.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Redstone_Repeater_%28N%29_JE5_BE2.png/150px-Redstone_Repeater_%28N%29_JE5_BE2.png",
         "initial_release": "Beta 1.3",
         "blast_resistance": 0.0,
         "fire_catch": false,
@@ -7503,6 +7809,74 @@
         ],
         "transparent": false
     },
+    "snow_brick_slab": {
+        "name": "Snow Brick Slab",
+        "image_url": "https://minecraft.wiki/images/thumb/Snow_Brick_Slab_JE1_BE1.png/150px-Snow_Brick_Slab_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.6,
+        "fire_catch": true,
+        "flammable": false,
+        "hardness": 0.6,
+        "luminous": false,
+        "map_color": "SNOW",
+        "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Shovel"
+        ],
+        "transparent": false
+    },
+    "snow_brick_stairs": {
+        "name": "Snow Brick Stairs",
+        "image_url": "https://minecraft.wiki/images/thumb/Snow_Brick_Stairs_%28N%29_JE1_BE1.png/150px-Snow_Brick_Stairs_%28N%29_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.6,
+        "fire_catch": false,
+        "flammable": "Unknown",
+        "hardness": 0.6,
+        "luminous": false,
+        "map_color": "SNOW",
+        "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Shovel"
+        ],
+        "transparent": "Partial"
+    },
+    "snow_brick_wall": {
+        "name": "Snow Brick Wall",
+        "image_url": "https://minecraft.wiki/images/thumb/Snow_Brick_Wall_%28ewU%29_JE1.png/150px-Snow_Brick_Wall_%28ewU%29_JE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.6,
+        "fire_catch": false,
+        "flammable": "Unknown",
+        "hardness": 0.6,
+        "luminous": false,
+        "map_color": "SNOW",
+        "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Shovel"
+        ],
+        "transparent": true
+    },
+    "snow_bricks": {
+        "name": "Snow Bricks",
+        "image_url": "https://minecraft.wiki/images/thumb/Snow_Bricks_JE1_BE1.png/150px-Snow_Bricks_JE1_BE1.png",
+        "initial_release": "26.4",
+        "blast_resistance": 0.6,
+        "fire_catch": false,
+        "flammable": false,
+        "hardness": 0.6,
+        "luminous": false,
+        "map_color": "SNOW",
+        "renewable": true,
+        "stackable": 64,
+        "tool": [
+            "Shovel"
+        ],
+        "transparent": false
+    },
     "soul_campfire": {
         "name": "Soul Campfire",
         "image_url": "https://minecraft.wiki/images/thumb/Soul_Campfire_JE1_BE1.gif/150px-Soul_Campfire_JE1_BE1.gif",
@@ -7641,7 +8015,7 @@
     },
     "spruce_leaves": {
         "name": "Spruce Leaves",
-        "image_url": "https://minecraft.wiki/images/thumb/Spruce_Leaves.png/150px-Spruce_Leaves.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Spruce_Leaves_JE2.png/150px-Spruce_Leaves_JE2.png",
         "initial_release": "Beta 1.2",
         "blast_resistance": 0.2,
         "fire_catch": true,
@@ -8260,7 +8634,7 @@
         "image_url": "https://minecraft.wiki/images/thumb/Target_JE1_BE1.png/150px-Target_JE1_BE1.png",
         "initial_release": "1.16",
         "blast_resistance": 0.5,
-        "fire_catch": true,
+        "fire_catch": false,
         "flammable": true,
         "hardness": 0.5,
         "luminous": false,
@@ -8342,7 +8716,7 @@
     },
     "torch": {
         "name": "Torch",
-        "image_url": "https://minecraft.wiki/images/thumb/Torch.gif/150px-Torch.gif",
+        "image_url": "https://minecraft.wiki/images/thumb/Torch_JE7.png/150px-Torch_JE7.png",
         "initial_release": "pre-alpha",
         "blast_resistance": 0.0,
         "fire_catch": false,
@@ -8631,7 +9005,7 @@
     },
     "vines": {
         "name": "Vines",
-        "image_url": "https://minecraft.wiki/images/thumb/Vines_JE2_BE2.png/150px-Vines_JE2_BE2.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Vines_%28N%29_JE2_BE2.png/150px-Vines_%28N%29_JE2_BE2.png",
         "initial_release": "Beta 1.8",
         "blast_resistance": 0.2,
         "fire_catch": true,

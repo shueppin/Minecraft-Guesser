@@ -86,6 +86,7 @@ def extract_obtaining(text: str, item_name: str) -> list:
         obtaining_values.add("Other")
     elif item_name.startswith("Bucket of"):
         obtaining_values.add("Other")
+        obtaining_values.discard("Mob loot")  # Remove the Wandering Trader drop (which is only on Bedrock Edition)
     elif item_name == "Dragon's Breath":
         obtaining_values.add("Other")
     elif item_name == "Netherite Spear":

@@ -13,10 +13,11 @@
         ],
         "spawn": [
             "Biome",
+            "Conversion",
             "Structure"
         ],
         "biomes": [
-            "Woodland Mansion"
+            "Woodland Mansion upon world generation."
         ]
     },
     "armadillo": {
@@ -32,7 +33,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Badlands",
@@ -57,7 +59,8 @@
             "Aquatic"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Lush Caves"
@@ -95,7 +98,7 @@
             "Arthropod"
         ],
         "spawn": [
-            "Block"
+            "Conversion"
         ],
         "biomes": []
     },
@@ -173,6 +176,7 @@
         ],
         "spawn": [
             "Biome",
+            "Conversion",
             "Structure"
         ],
         "biomes": [
@@ -194,9 +198,12 @@
             "Undead"
         ],
         "spawn": [
-            "Light level"
+            "Biome",
+            "Jockey"
         ],
-        "biomes": []
+        "biomes": [
+            "Desert:"
+        ]
     },
     "cat": {
         "name": "Cat",
@@ -211,6 +218,7 @@
             "Animal"
         ],
         "spawn": [
+            "Conversion",
             "Structure"
         ],
         "biomes": []
@@ -238,7 +246,7 @@
     },
     "chicken": {
         "name": "Chicken",
-        "image_url": "https://minecraft.wiki/images/thumb/Chicken_JE2_BE2.png/150px-Chicken_JE2_BE2.png",
+        "image_url": "https://minecraft.wiki/images/thumb/Chicken_JE3_BE3.png/150px-Chicken_JE3_BE3.png",
         "initial_release": "Alpha 1.0.14",
         "behavior": [
             "Passive"
@@ -249,11 +257,17 @@
             "Animal"
         ],
         "spawn": [
+            "Biome",
+            "Conversion",
             "Grass",
             "Hatching",
-            "Jockey"
+            "Jockey",
+            "Player action",
+            "Structure"
         ],
-        "biomes": []
+        "biomes": [
+            "The Nether:"
+        ]
     },
     "cod": {
         "name": "Cod",
@@ -312,8 +326,8 @@
             "Animal"
         ],
         "spawn": [
+            "Conversion",
             "Grass",
-            "Player action",
             "Structure"
         ],
         "biomes": []
@@ -391,7 +405,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Meadow",
@@ -533,7 +548,7 @@
             "Raiding"
         ],
         "biomes": [
-            "Woodland Mansion"
+            "Woodland Mansion upon world generation."
         ]
     },
     "fox": {
@@ -550,7 +565,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Dappled Forest",
@@ -590,7 +606,7 @@
             "Hostile"
         ],
         "health": 24,
-        "height": 0,
+        "height": 1.95,
         "classification": [
             "Monster",
             "Undead"
@@ -598,7 +614,8 @@
         "spawn": [
             "Biome",
             "Conversion",
-            "Light level"
+            "Light level",
+            "Reinforcement"
         ],
         "biomes": [
             "Deep Frozen Ocean",
@@ -683,7 +700,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Frozen Peaks",
@@ -741,6 +759,7 @@
         ],
         "spawn": [
             "Biome",
+            "Conversion",
             "Structure"
         ],
         "biomes": [
@@ -761,6 +780,7 @@
         ],
         "spawn": [
             "Biome",
+            "Conversion",
             "Structure"
         ],
         "biomes": [
@@ -842,7 +862,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Savanna",
@@ -867,6 +888,7 @@
         ],
         "spawn": [
             "Biome",
+            "Conversion",
             "Spawner",
             "Structure"
         ],
@@ -888,7 +910,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Mushroom Fields"
@@ -927,7 +950,8 @@
             "Aquatic"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Cold Ocean",
@@ -954,7 +978,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Bamboo Jungle",
@@ -976,7 +1001,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Bamboo Jungle",
@@ -998,10 +1024,13 @@
             "Undead"
         ],
         "spawn": [
+            "Biome",
             "Jockey",
             "Light level"
         ],
-        "biomes": []
+        "biomes": [
+            "Desert:"
+        ]
     },
     "parrot": {
         "name": "Parrot",
@@ -1055,6 +1084,7 @@
             "Animal"
         ],
         "spawn": [
+            "Conversion",
             "Grass",
             "Structure"
         ],
@@ -1139,8 +1169,8 @@
         "biomes": [
             "Deep Frozen Ocean",
             "Frozen Ocean",
+            "Frozen Peaks",
             "Frozen River",
-            "Frozen peaks",
             "Ice Spikes",
             "Jagged Peaks",
             "Snowy Plains",
@@ -1183,7 +1213,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Cherry Grove",
@@ -1266,6 +1297,7 @@
             "Animal"
         ],
         "spawn": [
+            "Conversion",
             "Grass",
             "Structure"
         ],
@@ -1285,6 +1317,7 @@
             "Monster"
         ],
         "spawn": [
+            "Conversion",
             "Structure"
         ],
         "biomes": []
@@ -1324,11 +1357,11 @@
         ],
         "spawn": [
             "Biome",
+            "Conversion",
             "Jockey",
             "Light level",
             "Spawner",
-            "Structure",
-            "Summoning"
+            "Structure"
         ],
         "biomes": [
             "Soul Sand Valley"
@@ -1349,6 +1382,7 @@
             "Undead"
         ],
         "spawn": [
+            "Conversion",
             "Lightning"
         ],
         "biomes": []
@@ -1367,6 +1401,7 @@
         ],
         "spawn": [
             "Biome",
+            "Conversion",
             "Effect",
             "Overworld",
             "Spawner"
@@ -1478,7 +1513,6 @@
             "Ice Caves",
             "Ice Spikes",
             "Jagged Peaks",
-            "Legacy Frozen Ocean",
             "Snowy Plains",
             "Snowy Slopes"
         ]
@@ -1496,7 +1530,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Basalt Deltas",
@@ -1518,11 +1553,11 @@
         "health": 8,
         "height": 0.98,
         "classification": [
-            "Animal",
             "Monster"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Sulfur Caves"
@@ -1661,7 +1696,7 @@
             "Raiding"
         ],
         "biomes": [
-            "Woodland Mansion"
+            "Woodland Mansion upon world generation."
         ]
     },
     "wandering_trader": {
@@ -1750,7 +1785,7 @@
             "Undead"
         ],
         "spawn": [
-            "Structure"
+            "Light level"
         ],
         "biomes": []
     },
@@ -1768,7 +1803,8 @@
             "Animal"
         ],
         "spawn": [
-            "Biome"
+            "Biome",
+            "Conversion"
         ],
         "biomes": [
             "Forest",
@@ -1868,6 +1904,7 @@
         ],
         "spawn": [
             "Biome",
+            "Conversion",
             "Structure"
         ],
         "biomes": [

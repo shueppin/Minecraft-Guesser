@@ -416,7 +416,6 @@
         "initial_release": "1.13",
         "drops_from_block": false,
         "obtaining": [
-            "Mob loot",
             "Other",
             "Trading"
         ],
@@ -466,7 +465,6 @@
         "initial_release": "1.13",
         "drops_from_block": false,
         "obtaining": [
-            "Mob loot",
             "Other",
             "Trading"
         ],
@@ -2641,6 +2639,18 @@
         "name": "Music Disc Creator (Music Box)",
         "image_url": "https://minecraft.wiki/images/Music_Disc_Creator_%28Music_Box%29_JE1_BE1.png",
         "initial_release": "1.21",
+        "drops_from_block": false,
+        "obtaining": [
+            "Container loot"
+        ],
+        "rarity": "Uncommon",
+        "renewable": false,
+        "stackable": 1
+    },
+    "music_disc_flurry": {
+        "name": "Music Disc Flurry",
+        "image_url": "https://minecraft.wiki/images/Music_Disc_Flurry_JE1_BE1.png",
+        "initial_release": "26.4",
         "drops_from_block": false,
         "obtaining": [
             "Container loot"

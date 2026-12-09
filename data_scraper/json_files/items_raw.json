@@ -918,7 +918,7 @@
         "stackable": "No",
         "size": "Height: 0.7 blocks\nWidth: 0.98 blocks",
         "drops": "1 Minecart",
-        "health points": "Has separate system; see Destruction",
+        "health points": "Has a separate system, see Destruction",
         "version": "pre-alpha",
         "toc obtaining": "Crafting\nEntity loot"
     },
@@ -949,6 +949,9 @@
     "Snowball": {
         "image": "https://minecraft.wiki/images/Snowball_JE3_BE3.png",
         "rarity tier": "Common",
+        "use cooldown": "0 s",
+        "projectile damage": "0HP",
+        "charge time": "0 s",
         "renewable": "Yes",
         "stackable": "Yes (16)",
         "size": "Height: 0.25 blocks\nWidth: 0.25 blocks",
@@ -962,7 +965,7 @@
         "stackable": "No",
         "flammable item?": "Yes",
         "size": "In Java Edition:\n\nHeight: 0.5625 blocks\nWidth: 1.375 blocks\n\nIn Bedrock Edition:\n\nHeight: 0.455 blocks\nWidth: 1.4 blocks",
-        "health points": "4HP",
+        "health points": "Has a separate system, see Destruction",
         "version": "Alpha 1.0.6",
         "toc obtaining": "Crafting"
     },
@@ -1029,6 +1032,9 @@
     "Egg": {
         "image": "https://minecraft.wiki/images/Egg_JE2_BE2.png",
         "rarity tier": "Common",
+        "use cooldown": "0 s",
+        "projectile damage": "0HP",
+        "charge time": "0 s",
         "renewable": "Yes",
         "stackable": "Yes (16)",
         "size": "Height: 0.25 blocks\nWidth: 0.25 blocks",
@@ -1058,7 +1064,7 @@
         "stackable": "No",
         "size": "Height: 0.7 blocks\nWidth: 0.98 blocks",
         "drops": "1 Minecart with Furnace",
-        "health points": "6HP",
+        "health points": "4HP",
         "version": "Alpha 1.0.14",
         "toc obtaining": "Crafting"
     },
@@ -1069,7 +1075,7 @@
         "stackable": "No",
         "size": "Height: 0.7 blocks\nWidth: 0.98 blocks",
         "drops": "1 Minecart with Chest\nplus contents",
-        "health points": "6HP",
+        "health points": "4HP",
         "version": "Alpha 1.0.14",
         "toc obtaining": "Natural generation\nCrafting"
     },
@@ -1145,6 +1151,7 @@
     "Bone Meal": {
         "image": "https://minecraft.wiki/images/Bone_Meal_JE3_BE3.png",
         "rarity tier": "Common",
+        "item description": "Fertilizer",
         "renewable": "Yes",
         "stackable": "Yes (64)",
         "version": "Beta 1.2",
@@ -1298,7 +1305,7 @@
     },
     "Cookie": {
         "image": "https://minecraft.wiki/images/Cookie_JE2_BE2.png",
-        "other names": "Biscuit (AU, NZ)",
+        "other names": "Biscuit (AU, GB, NZ)",
         "rarity tier": "Common",
         "consumption time": "32 game ticks (1.6 seconds)",
         "hunger": "2 ()",
@@ -1346,7 +1353,7 @@
     },
     "Cooked Chicken": {
         "image": "https://minecraft.wiki/images/Cooked_Chicken_JE3_BE3.png",
-        "other names": "Roast Chicken (GB) (NZ)",
+        "other names": "Roast Chicken (NZ)",
         "rarity tier": "Common",
         "consumption time": "32 game ticks (1.6 seconds)",
         "hunger": "6 ()",
@@ -2014,7 +2021,7 @@
         "stackable": "No",
         "size": "Height: 0.7 blocks\nWidth: 0.98 blocks",
         "drops": "If not exploded\n1 Minecart with TNT",
-        "health points": "6HP",
+        "health points": "4HP",
         "version": "1.5",
         "toc obtaining": "Crafting"
     },
@@ -2025,7 +2032,7 @@
         "stackable": "No",
         "size": "Height: 0.7 blocks\nWidth: 0.98 blocks",
         "drops": "1 Minecart with Hopper\nplus contents",
-        "health points": "6HP",
+        "health points": "4HP",
         "version": "1.5",
         "toc obtaining": "Crafting"
     },
@@ -2145,7 +2152,7 @@
         "stackable": "No",
         "size": "Height: 0.7 blocks\nWidth: 0.98 blocks",
         "drops": "Minecart (1)",
-        "health points": "6HP",
+        "health points": "4HP",
         "version": "1.7.2",
         "toc obtaining": ""
     },
@@ -2282,6 +2289,7 @@
     "Tipped Arrow": {
         "image": "https://minecraft.wiki/images/Arrow_of_Splashing_JE2.png",
         "rarity tier": "Common",
+        "item description": "Infestation: Taking damage spawns silverfish\nOozing: Dying will spawn slimes\nWeaving: Cobwebs won't slow you down, cobwebs spawn after death\nWind Charging: Release a burst of wind after death",
         "renewable": "Luck and Uncraftable : No\n\nAll others: Yes",
         "stackable": "Yes (64, only if same effect)",
         "size": "Height: 0.5 blocks\nWidth: 0.5 blocks",
@@ -2409,6 +2417,7 @@
     "Potion": {
         "image": "https://minecraft.wiki/images/Water_Bottle_JE2.png",
         "rarity tier": "Common",
+        "item description": "Infestation: Taking damage spawns silverfish\nOozing: Dying will spawn slimes\nWeaving: Cobwebs won't slow you down, cobwebs spawn after death\nWind Charging: Release a burst of wind after death",
         "consumption time": "32 game ticks (1.6 seconds)",
         "always consumable": "Yes",
         "renewable": "Luck and Uncraftable , Decay : No\n\nAll others: Yes",
@@ -2419,6 +2428,8 @@
     "Splash Potion": {
         "image": "https://minecraft.wiki/images/Splash_Water_Bottle_JE2.png",
         "rarity tier": "Common",
+        "item description": "Infestation: Taking damage spawns silverfish\nOozing: Dying will spawn slimes\nWeaving: Cobwebs won't slow you down, cobwebs spawn after death\nWind Charging: Release a burst of wind after death",
+        "charge time": "0 s",
         "renewable": "Luck and Uncraftable , Decay : No\n\nAll others: Yes",
         "stackable": "No",
         "version": "1.9",
@@ -2427,6 +2438,8 @@
     "Lingering Potion": {
         "image": "https://minecraft.wiki/images/Lingering_Water_Bottle_JE2.png",
         "rarity tier": "Common",
+        "item description": "Infestation: Taking damage spawns silverfish\nOozing: Dying will spawn slimes\nWeaving: Cobwebs won't slow you down, cobwebs spawn after death\nWind Charging: Release a burst of wind after death",
+        "charge time": "0 s",
         "renewable": "Luck and Uncraftable , Decay : No\n\nAll others: Yes",
         "stackable": "No",
         "version": "1.9",
@@ -2443,6 +2456,7 @@
     "Totem of Undying": {
         "image": "https://minecraft.wiki/images/Totem_of_Undying_JE2_BE2.png",
         "rarity tier": "Uncommon",
+        "item description": "Prevents death",
         "status effects": "Absorption II (0:05)\nRegeneration II (0:45)\nFire Resistance I (0:40)",
         "renewable": "Yes",
         "stackable": "No",
@@ -3528,6 +3542,8 @@
         "image": "https://minecraft.wiki/images/thumb/Wind_Charge_JE2_BE2.webp/160px-Wind_Charge_JE2_BE2.webp",
         "rarity tier": "Common",
         "use cooldown": "0.5 seconds (10 ticks)",
+        "projectile damage": "0HP",
+        "charge time": "0 s",
         "renewable": "Yes",
         "stackable": "Yes (64)",
         "version": "1.20.5",
@@ -3614,6 +3630,7 @@
     "Ominous Bottle": {
         "image": "https://minecraft.wiki/images/Ominous_Bottle_JE1_BE1.png",
         "rarity tier": "Uncommon",
+        "item description": "Causes an ominous event when entering a village or trial chamber",
         "status effects": "Bad Omen",
         "renewable": "Yes",
         "stackable": "Yes (64)",
@@ -3631,6 +3648,7 @@
     "Potion of Infestation": {
         "image": "https://minecraft.wiki/images/Potion_of_Infestation_JE1.png",
         "rarity tier": "Common",
+        "item description": "Taking damage spawns silverfish",
         "consumption time": "32 game ticks (1.6 seconds)",
         "always consumable": "Yes",
         "renewable": "Yes",
@@ -3641,6 +3659,7 @@
     "Potion of Oozing": {
         "image": "https://minecraft.wiki/images/Potion_of_Oozing_JE1.png",
         "rarity tier": "Common",
+        "item description": "Dying will spawn slimes",
         "consumption time": "32 game ticks (1.6 seconds)",
         "always consumable": "Yes",
         "renewable": "Yes",
@@ -3651,6 +3670,7 @@
     "Potion of Weaving": {
         "image": "https://minecraft.wiki/images/Potion_of_Weaving_JE1.png",
         "rarity tier": "Common",
+        "item description": "Cobwebs won't slow you down, cobwebs spawn after death",
         "consumption time": "32 game ticks (1.6 seconds)",
         "always consumable": "Yes",
         "renewable": "Yes",
@@ -3661,6 +3681,7 @@
     "Potion of Wind Charging": {
         "image": "https://minecraft.wiki/images/Potion_of_Wind_Charging_JE1.png",
         "rarity tier": "Common",
+        "item description": "Release a burst of wind after death",
         "consumption time": "32 game ticks (1.6 seconds)",
         "always consumable": "Yes",
         "renewable": "Yes",
@@ -3890,6 +3911,7 @@
     },
     "Copper Horse Armor": {
         "image": "https://minecraft.wiki/images/thumb/Copper_Horse_Armor_JE1_BE1.png/160px-Copper_Horse_Armor_JE1_BE1.png",
+        "other names": "Copper Horse Armour (AU, CA, GB, NZ)",
         "rarity tier": "Common",
         "armor": "4 ()",
         "armor toughness": "0 ()",
@@ -4101,10 +4123,30 @@
     "Ice Ball": {
         "image": "https://minecraft.wiki/images/Ice_Ball_JE1_BE1.png",
         "rarity tier": "Common",
+        "use cooldown": "0 s",
+        "projectile damage": "Varies based on travel speed",
+        "charge time": "0 s",
         "renewable": "Yes",
         "stackable": "Yes (16)",
         "size": "Height: 0.25 blocks\nWidth: 0.25 blocks",
         "version": "26.4",
         "toc obtaining": "Mob loot"
+    },
+    "Potion of Freezing": {
+        "image": "https://minecraft.wiki/images/Potion_of_Freezing_JE1.png",
+        "rarity tier": "Common",
+        "status effects": "Freezing",
+        "renewable": "Yes",
+        "stackable": "No",
+        "version": "26.4",
+        "toc obtaining": "Brewing"
+    },
+    "Music Disc Flurry": {
+        "image": "https://minecraft.wiki/images/Music_Disc_Flurry_JE1_BE1.png",
+        "rarity tier": "Uncommon",
+        "renewable": "No",
+        "stackable": "No",
+        "version": "26.4",
+        "toc obtaining": "Generated loot"
     }
 }
