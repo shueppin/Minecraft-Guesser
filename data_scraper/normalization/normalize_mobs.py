@@ -52,6 +52,7 @@ def extract_spawn_and_biomes(text: str, mob_name: str) -> tuple[list[str], list[
         "grass": "Grass",
         "light level": "Light level",
         "block": "Block",
+        "bee nest": "Block",
         "effect": "Effect",
         "ender pearl": "Ender Pearl",
         "shearing": "Player action",
@@ -78,13 +79,16 @@ def extract_spawn_and_biomes(text: str, mob_name: str) -> tuple[list[str], list[
         "sculk": "Block",
         "player": "Player action",
         "horse trap": "Summoning",
+
         "wither": "",  # Ignore this, from the wither, before setting the Conversion label, because they only spawn in bedrock edition from the wither
-        "when": "Conversion",  # Thinks like growing up or being in a dimension too long
+
+        "breed": "",  # Ignore this before setting Conversion label, because the wiki now says "When two adults breed"
+
+        "when": "Conversion",  # Things like growing up or being in a dimension too long
 
         # The following are elements which should be ignored because they are filler lines
         "charged": "",
         "spawning": "",
-        "breed": "",
         "regular": "",
         "wandering trader": "",
         "overworld": "",
