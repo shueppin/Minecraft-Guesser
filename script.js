@@ -457,7 +457,6 @@ function updatePossibleCount() {
 
 
 function finishGame() {
-
     gameFinished = true;
 
     scoreContainer.innerHTML = `
@@ -478,10 +477,9 @@ function finishGame() {
 }
 
 function renderScore(rows) {
-
     const guessesNeeded = guesses.length;
-    const totalItems = Object.keys(allData).length;
-    const band = Math.round((totalItems / RANK_BANDS) * 10) / 10;   // size of one rank band
+    const totalAnswers = Object.keys(allData).length;
+    const band = Math.round((totalAnswers / RANK_BANDS) * 10) / 10;   // size of one rank band
 
     let guessPenalty, rankPenalty, normalCount, ambiguousCount;
 
@@ -504,10 +502,10 @@ function renderScore(rows) {
         : `${normalCount} × ${SCORE_DEDUCTION_PER_GUESS}`;
 
     const rankExplanation = rows
-        ? `After the game, each of your guesses is compared with every item you could have picked at that moment.
+        ? `After the game, each of your guesses is compared with every possible answer you could have guessed at that moment.
            The best guess is the one that leaves the fewest possible answers on average. 
-           For each guess we count how many items would have been <b>strictly better</b>. 
-           You lose <b>1 point per ${band} better items</b> (${Math.round(100 / RANK_BANDS)}% of all ${totalItems} items), rounded up:
+           For each guess we count how many possible answers would have been <b>strictly better</b>. 
+           You lose <b>1 point per ${band} better answer</b> (${Math.round(100 / RANK_BANDS)}% of all ${totalAnswers} answers), rounded up:
            0 better = 0 points, 1–${band} = 1 point, ${band + 1}–${band * 2} = 2 points, and so on.
            Ties with the best guess cost nothing.`
         : `The analysis was not available, so no rank penalty was applied.`;
