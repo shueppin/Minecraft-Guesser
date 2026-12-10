@@ -10,11 +10,11 @@ This project is inspired by [mcdle.net](https://mcdle.net).
 
 ## Features
 
+- **Web Interface**: Play the game in your browser
 - **Multiple Game Modes**: Guess mobs, items, or blocks
 - **Analyzer**: Analyze your performance and get insights on best guesses
-- **Rating System**: Track your performance and scores (based on the number of guesses)
-- **Responsive Web Interface**: Play the game in your browser
-- **Java Solver**: It contains a proof-of-concept of a solver, for local use
+- **Rating System**: Track your performance and scores (based on the number of guesses and how good those were)
+- **Python copies of the original solvers**: It contains a python version of two different solvers for the game. They can  be compared against each other to see the strengths and weaknesses of each one. 
 
 
 ## Quick Start
@@ -31,6 +31,11 @@ This project is inspired by [mcdle.net](https://mcdle.net).
 ### Run the testing server (not for production)
 1. Run the server: `python testing_server.py`
 2. Open your browser and visit the game interface (with `http://localhost:8000`)
+
+
+### Compare the two solvers
+1. Go to the `data_scraper` directory
+2. Run the comparison script: `python comparison.py`
 
 
 ## Attribution
